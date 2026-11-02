@@ -281,5 +281,53 @@ export const PRESS_RELEASES: PressRelease[] = [
         4WHEELS Rent a Car operates its official head office exclusively at <strong>Plot number 5, Block F1, Johar Town Phase 1, Lahore</strong>. Any claimed branch or franchise in other cities or areas should be verified via our <a href="/official/" class="text-red-600 font-bold hover:underline">Official Verification Hub</a>.
       </p>
     `
+  },
+  {
+    slug: '4wheels-announces-certified-epa-car-testing-station-johar-town-lahore',
+    title: '4WHEELS to Launch Certified EPA Vehicle Emission and Fitness Testing Station at Johar Town Headquarters',
+    subtitle: 'New environmental compliance facility will open in upcoming weeks at Plot 5, Block F1, Johar Town Phase 1, Lahore, providing vehicle emission testing, smoke opacity checks, and anti-smog roadworthiness certification.',
+    category: 'Company Announcement',
+    datePublished: '2026-11-02',
+    dateModified: '2026-11-02',
+    publisher: '4WHEELS Rent a Car Corporate Media Centre',
+    author: '4WHEELS Technical & Compliance Operations',
+    heroImage: '/images/press/epa-testing-station-announcement.jpg',
+    summary: '4WHEELS Rent a Car announces the upcoming launch of its certified EPA Vehicular Emission & Fitness Testing Station at its Johar Town headquarters in Lahore within a few weeks, reinforcing anti-smog compliance and certified roadworthiness.',
+    contentHtml: `
+      <p class="lead text-lg font-medium text-slate-800 mb-6">
+        <strong>LAHORE, PAKISTAN (November 2, 2026)</strong> — In active alignment with Punjab Environmental Protection Agency (EPA) anti-smog initiatives and vehicular fitness mandates, 4WHEELS Rent a Car officially announces that a brand-new, certified <strong>EPA Vehicular Emission &amp; Fitness Testing Station</strong> will be launched at its primary headquarters in Johar Town Phase 1, Lahore in just a few weeks.
+      </p>
+
+      <div class="bg-emerald-50 border-l-4 border-emerald-500 p-4 mb-6 text-sm text-emerald-900 rounded-r-lg">
+        <strong>Facility Location:</strong> Plot number 5, Block F1, Johar Town Phase 1, Lahore (Onsite at 4WHEELS Showroom &amp; Fleet Grounds). Expected public operations commence within the upcoming weeks.
+      </div>
+
+      <h2 class="text-xl font-bold text-slate-900 mt-8 mb-4">Combating Seasonal Smog Through Rigorous Fleet Standards</h2>
+      <p class="mb-4 text-slate-700">
+        Vehicle emissions contribute substantially to seasonal winter smog across Lahore and the broader Punjab motorway belt. As a leading car rental provider in Lahore since 2008, 4WHEELS has consistently maintained a strict zero-smoke, peak-efficiency policy for its core fleet. The establishment of this dedicated, on-site EPA testing station formalizes this commitment with high-precision digital emission analyzers and opacity testing equipment.
+      </p>
+
+      <h2 class="text-xl font-bold text-slate-900 mt-8 mb-4">Key Testing Capabilities &amp; Services</h2>
+      <p class="mb-4 text-slate-700">
+        The upcoming testing facility will feature modern automotive diagnostic equipment, including:
+      </p>
+      <ul class="list-disc pl-6 space-y-2 mb-6 text-slate-700">
+        <li><strong>Computerized Exhaust Gas Analysis:</strong> Accurate real-time measurements of Carbon Monoxide (CO), Hydrocarbons (HC), and air-fuel equivalence ratio (Lambda).</li>
+        <li><strong>Diesel Smoke Opacity Testing:</strong> High-precision optical opacity meters for commercial vans, Toyota Fortuner diesels, HiAce Grand Cabins, and Toyota Coaster minibuses.</li>
+        <li><strong>Multi-Point Mechanical Fitness Audit:</strong> Comprehensive checks on braking balance, suspension integrity, tire tread safety, and catalytic converter health.</li>
+        <li><strong>Official Compliance Certification:</strong> Issuance of verifiable EPA vehicle fitness passes certifying roadworthiness for Lahore traffic and motorway corridors.</li>
+      </ul>
+
+      <h2 class="text-xl font-bold text-slate-900 mt-8 mb-4">Open to 4WHEELS Fleet, Corporate Partners, and Private Motorists</h2>
+      <p class="mb-4 text-slate-700">
+        In addition to certifying 100% of the 4WHEELS rental fleet prior to dispatch, the testing center will welcome corporate partner fleets, logistics operators, and private vehicle owners throughout Johar Town, Faisal Town, Wapda Town, and DHA Lahore who require certified environmental testing.
+      </p>
+
+      <h2 class="text-xl font-bold text-slate-900 mt-8 mb-4">Inquiries &amp; Pre-Launch Information</h2>
+      <p class="mb-6 text-slate-700">
+        For inquiries regarding vehicle emission testing or fleet pre-inspections, contact official 4WHEELS customer care at <strong>0321 6616644</strong> or visit the <a href="/official/" class="text-red-600 font-bold hover:underline">4WHEELS Official Verification Hub</a>.
+      </p>
+    `
   }
 ];
+

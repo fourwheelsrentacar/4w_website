@@ -270,8 +270,187 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     lastReviewed: '2026-08-18',
     contentStatus: 'Fresh',
     author: '4WHEELS Editorial Team'
+  },
+  {
+    slug: 'overseas-pakistanis-car-rental-guide-lahore',
+    title: 'Overseas Pakistanis Guide to Renting a Car in Lahore: Airport Pickup, NICOP Rules & Long-Term Rates',
+    category: 'Airport Travel',
+    excerpt: 'Comprehensive vehicle rental guide for British, American, Canadian, and Gulf-based Overseas Pakistanis visiting Lahore. Covers Allama Iqbal Airport terminal pickup, NICOP & foreign license rules, family SUVs, and multi-week rental discounts.',
+    directAnswer: 'Overseas Pakistanis can easily book vehicles with 4WHEELS Rent a Car using their valid National Identity Card for Overseas Pakistanis (NICOP) or foreign passport along with a valid international or home country driving license. 4WHEELS provides flight-synchronized terminal pickup at Allama Iqbal International Airport (LHE), family-sized 7-seater SUVs (Toyota Fortuner, Kia Grand Carnival), and flexible weekly or monthly discounted packages.',
+    keyFacts: [
+      { label: 'Accepted ID', value: 'NICOP / Foreign Passport' },
+      { label: 'Driving License', value: 'Valid International Driving Permit (IDP) or Domestic License' },
+      { label: 'Airport Curbside Delivery', value: 'Allama Iqbal International Airport (LHE) Terminal Arrivals' },
+      { label: 'Recommended Family Vehicles', value: 'Toyota Fortuner, Kia Grand Carnival, Corolla Altis X' },
+      { label: 'Payment & Verification', value: 'Advance reservation via WhatsApp with zero currency markup' }
+    ],
+    contentSections: [
+      {
+        heading: '1. Fast-Track Documentation for Overseas Visitors (NICOP & Passport)',
+        body: 'Visiting Lahore for family reunions, weddings, or business should not involve bureaucratic rental delays. 4WHEELS recognizes NICOP cards, foreign passports, and international driving permits. You can submit your flight itinerary and identity documents securely via WhatsApp prior to departure, allowing your rental agreement to be pre-processed and ready before your plane lands.'
+      },
+      {
+        heading: '2. Allama Iqbal International Airport (LHE) Curbside Delivery',
+        body: 'Avoid unreliable taxi queues and surge pricing late at night. 4WHEELS monitors incoming international flights into Lahore (including direct and connecting flights from Heathrow, Manchester, JFK, Dubai, Doha, and Jeddah). Our uniformed representative or chauffeur greets your family right at the terminal exit with the vehicle parked and air conditioning chilled.'
+      },
+      {
+        heading: '3. Choosing the Right Vehicle for Your Family Stay',
+        body: 'Overseas families traveling with multiple international luggage bags typically choose either the 7-seater Toyota Fortuner (ideal for city driving and outstation trips to Islamabad or northern valleys) or the 11-seater Kia Grand Carnival (supreme luxury and luggage volume for wedding shopping in Gulberg and Anarkali). For independent solo drivers, the Toyota Corolla Altis Grande or Honda Civic FE provides executive comfort and excellent fuel economy.'
+      },
+      {
+        heading: '4. Self-Drive vs. Chauffeur for Overseas Drivers',
+        body: 'While Lahore has modern signal-free corridors and well-maintained bypasses like Lahore Ring Road, city traffic patterns can be intense for drivers accustomed to UK, US, or Gulf road rules. Renting with a vetted, route-knowledgeable 4WHEELS driver allows your family to relax, navigate shopping districts stress-free, and handle all parking responsibilities without fatigue.'
+      },
+      {
+        heading: '5. Multi-Week & Monthly Discounted Rates',
+        body: 'For stays ranging from two weeks to three months, 4WHEELS provides special extended-rental discounts with complimentary periodic servicing, vehicle replacement guarantees, and 24/7 dedicated customer care support.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Can I book from abroad before flying to Pakistan?',
+        answer: 'Yes. Most overseas clients book 1 to 3 weeks in advance through our official WhatsApp hotline (+92 321 6616644) to guarantee their preferred vehicle model, color, and year.'
+      },
+      {
+        question: 'What happens if my international flight is delayed?',
+        answer: 'Our airport logistics team tracks your flight status in real time. We adjust pickup schedules automatically with zero late-arrival cancellation fees.'
+      },
+      {
+        question: 'Are baby seats and child booster seats available?',
+        answer: 'Yes, child safety seats can be requested in advance for your airport pickup or daily rental.'
+      }
+    ],
+    urduSummary: 'اوورسیز پاکستانی نائیکوپ (NICOP) یا غیر ملکی پاسپورٹ پر باآسانی علامہ اقبال ایئرپورٹ پر گاڑی حاصل کر سکتے ہیں۔ فیملیز کے لیے فارچیونر، کارنیول اور کرولا آلٹس کی بہترین گاڑیاں دستیاب ہیں۔',
+    sources: [
+      { title: '4WHEELS Overseas Customer Policy' },
+      { title: 'Civil Aviation Authority (CAA) Lahore Airport Guidelines' }
+    ],
+    datePublished: '2026-11-02',
+    dateModified: '2026-11-02',
+    lastReviewed: '2026-11-02',
+    contentStatus: 'Fresh',
+    author: '4WHEELS Editorial Team',
+    relatedVehicleSlug: 'toyota-fortuner',
+    relatedRouteSlug: 'lahore-to-islamabad'
+  },
+  {
+    slug: 'corporate-official-delegation-car-rental-lahore',
+    title: 'Corporate & Official Delegation Car Rental in Lahore: Executive Fleet, Chauffeurs & B2B Invoicing',
+    category: 'Corporate Mobility',
+    excerpt: 'Strategic vehicle rental guide for multinational corporate executives, government trade missions, diplomatic guests, and corporate event organizers in Lahore. Features premium luxury fleets, vetted chauffeurs, and PRA/FBR compliant invoicing.',
+    directAnswer: '4WHEELS Rent a Car delivers specialized corporate fleet mobility for official trade missions, multinational conferences, and VIP delegations visiting Lahore. We provide executive sedans (Audi A6, Toyota Corolla Altis Grande), luxury 4x4 SUVs (Toyota Land Cruiser Prado, Fortuner Legender), executive passenger vans (Toyota HiAce Grand Cabin), background-verified executive chauffeurs, and formal tax-compliant corporate billing with NTN and STRN.',
+    keyFacts: [
+      { label: 'Executive Fleet', value: 'Audi A6, Land Cruiser Prado, Fortuner Legender, HiAce' },
+      { label: 'Corporate Billing', value: 'NTN & PRA/FBR GST Compliant Invoices' },
+      { label: 'Chauffeur Standards', value: 'Formally dressed, English-speaking, route-trained' },
+      { label: 'Coverage Area', value: 'Lahore metropolitan, M-2 Motorway, Islamabad & Faisalabad' },
+      { label: 'Dedicated Account Manager', value: 'Single point of contact for fleet coordination' }
+    ],
+    contentSections: [
+      {
+        heading: '1. Executive Fleet Standards for Corporate Mobility',
+        body: 'Official corporate delegations require pristine vehicle presentation, mechanical reliability, and uncompromised dignity. 4WHEELS maintains dedicated executive units including German luxury sedans (Audi A6), diplomatic-grade 4x4 SUVs (Land Cruiser Prado, Fortuner Legender), and high-roof executive vans (Toyota HiAce Grand Cabin) outfitted with high-performance climate control, leather upholstery, and rear passenger privacy.'
+      },
+      {
+        heading: '2. Professional Chauffeurs & Security Protocol',
+        body: 'Our corporate chauffeurs undergo thorough background verification, defensive driving assessments, and protocol etiquette training. Familiar with high-security venues such as Lahore Cantonment, Pearl Continental, Nishat Hotel, Royal Palm, Expo Centre Johar Town, and provincial secretariats, our chauffeurs ensure punctuality, discretion, and optimal transit routes.'
+      },
+      {
+        heading: '3. Transparent B2B Billing & Institutional Tax Invoicing',
+        body: 'Corporate finance teams need structured, audit-ready billing. 4WHEELS provides formal corporate invoices bearing our National Tax Number (NTN) and Sales Tax Registration Number (STRN), fully compliant with Punjab Revenue Authority (PRA) withholding tax protocols. We offer flexible daily corporate packages, weekly mission billing, and monthly corporate lease arrangements.'
+      },
+      {
+        heading: '4. Intercity Corporate Corridors (Lahore – Islamabad – Faisalabad)',
+        body: 'For business delegations attending meetings across multiple manufacturing hubs and federal ministries, 4WHEELS provides seamless intercity transportation via the M-2 and M-3 motorways. Every vehicle is pre-equipped with active M-Tags for zero-delay toll plaza passage and real-time tracking.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Can 4WHEELS provide multiple identical vehicles for a trade delegation?',
+        answer: 'Yes. We frequently mobilize unified corporate motorcades, such as fleets of matching White or Black Corolla Altis sedans, Fortuners, or HiAce passenger vans for large conferences and summit events.'
+      },
+      {
+        question: 'What are the credit terms for corporate clients?',
+        answer: 'Established corporate clients and registered institutions can establish monthly corporate accounts subject to standard credit assessment and contractual agreements.'
+      },
+      {
+        question: 'Do you offer airport protocol and luggage escort vans?',
+        answer: 'Yes, we provide dedicated airport transfer motorcades with separate luggage support vans if required.'
+      }
+    ],
+    urduSummary: 'ملٹی نیشنل کمپنیوں اور سرکاری وفود کے لیے وی آئی پی گاڑیاں (آڈی A6، پراڈو، فارچیونر) اور باضابطہ ٹیکس انوائسنگ کی سہولت دستیاب ہے۔ تربیت یافتہ ڈرائیورز اور جدید گاڑیاں فراہم کی جاتی ہیں۔',
+    sources: [
+      { title: '4WHEELS Corporate Logistics Charter' },
+      { title: 'Punjab Revenue Authority (PRA) Withholding Guidelines' }
+    ],
+    datePublished: '2026-11-02',
+    dateModified: '2026-11-02',
+    lastReviewed: '2026-11-02',
+    contentStatus: 'Fresh',
+    author: '4WHEELS Corporate Division',
+    relatedVehicleSlug: 'audi-a6',
+    relatedRouteSlug: 'lahore-to-islamabad'
+  },
+  {
+    slug: 'epa-vehicle-testing-lahore-fleet-emission-standards',
+    title: 'EPA Vehicle Emission Testing in Lahore: 4WHEELS Roadworthiness Standards & Upcoming Johar Town Center',
+    category: 'Rental Rules',
+    excerpt: 'Guide to Punjab Environmental Protection Agency (EPA) vehicle emission regulations, anti-smog compliance in Lahore, and 4WHEELS roadworthiness inspections. Highlights the upcoming launch of our certified EPA testing facility at Johar Town.',
+    directAnswer: 'To combat winter smog and ensure peak road safety, vehicles operating in Lahore must comply with Punjab Environmental Protection Agency (EPA) vehicular emission standards. 4WHEELS rigorously inspects all rental fleet vehicles for zero smoke, optimal catalytic performance, and certified fitness. Furthermore, 4WHEELS is launching an official, certified EPA Vehicular Emission & Fitness Testing Station at our Johar Town headquarters in just a few weeks.',
+    keyFacts: [
+      { label: 'Upcoming Facility', value: 'Certified EPA Vehicular Emission & Fitness Testing Station' },
+      { label: 'Facility Location', value: 'Plot 5, Block F1, Johar Town Phase 1, Lahore' },
+      { label: 'Launch Timeline', value: 'Launching in upcoming weeks' },
+      { label: 'Regulatory Body', value: 'Punjab Environmental Protection Agency (EPA)' },
+      { label: 'Fleet Quality Guarantee', value: '100% Smog-Compliant, Certified Roadworthy' }
+    ],
+    contentSections: [
+      {
+        heading: '1. Understanding Lahore Smog & EPA Vehicular Emission Standards',
+        body: 'During seasonal smog windows in Punjab, vehicle exhaust emissions are a primary focal point for the Environmental Protection Agency (EPA Punjab) and traffic regulatory authorities. Renting a sub-standard, smoky car risks police checkpoints, heavy traffic challans, and breakdown delays. 4WHEELS guarantees that every vehicle in our fleet meets strict smoke-density, carbon monoxide, and hydrocarbon emission thresholds.'
+      },
+      {
+        heading: '2. 4WHEELS Multi-Point Roadworthiness & Environmental Audit',
+        body: 'Before any vehicle is dispatched to a self-drive client or corporate client, our automotive technicians perform a thorough diagnostic check covering: catalytic converter efficiency, engine air-fuel ratio, brake pad thickness, tire tread depth, suspension bushings, and functional exterior illumination. This preventative maintenance ensures maximum fuel economy and total reliability.'
+      },
+      {
+        heading: '3. Upcoming Certified EPA Vehicle Testing Center at Johar Town HQ',
+        body: 'In an exciting expansion of our automotive services, 4WHEELS is establishing a certified EPA Vehicle Emission & Fitness Testing Station right at our central showroom location (Plot number 5, Block F1, Johar Town Phase 1, Lahore). Launching in just a few weeks, this facility will feature computerized exhaust gas analyzers, opacity meters, and certified inspection bays serving our fleet, corporate clients, and public vehicle owners.'
+      },
+      {
+        heading: '4. Why Environmental Compliance Protects Rental Customers',
+        body: 'When you drive an EPA-compliant 4WHEELS rental vehicle across Lahore Ring Road, Mall Road, or the M-2 Motorway, you can travel with complete peace of mind. Our cars are certified green, pass all environmental mobile enforcement checks, and run at peak thermal efficiency for lower fuel costs.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'When will the new EPA vehicle testing station open at Johar Town?',
+        answer: 'Installation and equipment calibration are currently underway. The facility is scheduled to officially launch operations in just a few weeks.'
+      },
+      {
+        question: 'Can private car owners test their cars at the 4WHEELS EPA station?',
+        answer: 'Yes. Once fully operational, the station will welcome both corporate commercial fleets and private motorists seeking official environmental roadworthiness testing.'
+      },
+      {
+        question: 'Are all 4WHEELS rental cars pre-tested for emissions?',
+        answer: 'Yes, 100% of vehicles dispatched from 4WHEELS are certified to operate without visible exhaust smoke and meet all local environmental standards.'
+      }
+    ],
+    urduSummary: 'پنجاب انوائرنمنٹ پروٹیکشن ایجنسی (EPA) کے تحت 4WHEELS کی تمام گاڑیاں اسموگ فری اور فٹنس سرٹیفائیڈ ہیں۔ جوہر ٹاؤن ہیڈ کوارٹر پر چند ہی ہفتوں میں مصدقہ EPA ٹیسٹنگ اسٹیشن کا باقاعدہ آغاز کیا جا رہا ہے۔',
+    sources: [
+      { title: 'Punjab Environmental Protection Agency (EPA) Directives' },
+      { title: 'Punjab Clean Air Policy & Anti-Smog Action Plan' }
+    ],
+    datePublished: '2026-11-02',
+    dateModified: '2026-11-02',
+    lastReviewed: '2026-11-02',
+    contentStatus: 'Fresh',
+    author: '4WHEELS Technical Safety Team',
+    relatedVehicleSlug: 'toyota-corolla'
   }
 ];
+
+
 
 export function getGuideBySlug(slug: string): GuideArticle | undefined {
   return GUIDE_ARTICLES.find(g => g.slug === slug);
