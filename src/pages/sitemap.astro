@@ -6,6 +6,7 @@ import { PAKISTAN_ROUTES } from '../data/routes';
 import { PAKISTAN_BRANDS } from '../data/brands';
 import { PAKISTAN_VEHICLE_CATALOG } from '../data/pakistanVehicles';
 import { BUSINESS_INFO } from '../data/business';
+import { getAllCuratedComparisons } from '../utils/comparisonEngine';
 
 const title = "HTML Sitemap & Complete Directory | 4WHEELS Rent a Car";
 const description = "Comprehensive sitemap directory of 4WHEELS Rent a Car Pakistan. Browse all rental services, Lahore neighborhood hubs, intercity routes, and vehicle models.";
@@ -19,6 +20,7 @@ const breadcrumbItems = [
 const locations = getPublishedLocations();
 const routes = PAKISTAN_ROUTES;
 const brands = PAKISTAN_BRANDS;
+const curatedComparisons = getAllCuratedComparisons();
 
 const mainPages = [
   { name: 'Home', path: '/' },
@@ -241,6 +243,27 @@ const servicePages = [
               </a>
             ))}
           </div>
+        </div>
+      </div>
+
+      <!-- Row 4: Programmatic Vehicle Comparisons -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8">
+        <div class="flex items-center justify-between mb-4 pb-2 border-b border-slate-200">
+          <h2 class="text-xl font-black text-slate-900 flex items-center gap-2">
+            <span>⚖️</span> Head-to-Head Vehicle Comparisons ({curatedComparisons.length} Guides)
+          </h2>
+          <a href="/compare-vehicles/" class="text-xs font-bold text-red-600 hover:underline">Compare Vehicles Hub →</a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-xs">
+          {curatedComparisons.map(c => (
+            <a
+              href={`/compare/${c.slug}/`}
+              class="text-slate-700 hover:text-red-600 py-1 flex items-center justify-between border-b border-slate-100 last:border-0"
+            >
+              <span>• {c.vehicleA.model} vs {c.vehicleB.model}</span>
+              <span class="text-[10px] text-slate-400">{c.segment}</span>
+            </a>
+          ))}
         </div>
       </div>
 

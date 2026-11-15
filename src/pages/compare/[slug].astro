@@ -1,0 +1,407 @@
+---
+import SEOHead from '../../components/SEOHead.astro';
+import HeaderComp from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import CTASection from '../../components/CTASection.astro';
+import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
+import { BUSINESS_INFO } from '../../data/business';
+import { getAllCuratedComparisons, createVehicleComparison, CURATED_COMPARISONS } from '../../utils/comparisonEngine';
+
+export function getStaticPaths() {
+  const comparisons = getAllCuratedComparisons();
+  return comparisons.map(comp => ({
+    params: { slug: comp.slug },
+    props: { comp }
+  }));
+}
+
+const { comp } = Astro.props;
+
+if (!comp) {
+  return Astro.redirect('/compare-vehicles/');
+}
+
+const canonicalUrl = `${BUSINESS_INFO.siteUrl}/compare/${comp.slug}/`;
+
+const breadcrumbItems = [
+  { name: 'Home', path: '/' },
+  { name: 'Compare Vehicles', path: '/compare-vehicles/' },
+  { name: `${comp.vehicleA.model} vs ${comp.vehicleB.model}`, path: `/compare/${comp.slug}/` }
+];
+
+const vA = comp.vehicleA;
+const vB = comp.vehicleB;
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": comp.faqs.map(faq => ({
+    "@type": "Question",
+    "name": faq.question,
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": faq.answer
+    }
+  }))
+};
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <SEOHead
+    title={comp.title}
+    description={comp.metaDescription}
+    canonicalUrl={canonicalUrl}
+  />
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  <BreadcrumbSchema items={breadcrumbItems} />
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+  <HeaderComp />
+
+  <main>
+    <!-- Breadcrumbs -->
+    <nav class="bg-slate-100/80 border-b border-slate-200 py-3 px-4 sm:px-6 lg:px-8 text-xs text-slate-500">
+      <div class="max-w-7xl mx-auto flex items-center gap-2">
+        <a href="/" class="hover:text-red-600">Home</a>
+        <span>/</span>
+        <a href="/compare-vehicles/" class="hover:text-red-600">Vehicle Comparisons</a>
+        <span>/</span>
+        <span class="font-bold text-slate-900">{vA.model} vs {vB.model}</span>
+      </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <section class="bg-gradient-to-b from-slate-100 via-white to-slate-50 py-10 md:py-14 border-b border-slate-200">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider inline-block mb-3">
+          {comp.segment}
+        </span>
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 tracking-tight">
+          {vA.brand} {vA.model} <span class="text-red-600">vs</span> {vB.brand} {vB.model}
+        </h1>
+        <p class="text-slate-600 text-sm sm:text-base mt-3 max-w-2xl mx-auto font-medium">
+          Comprehensive rental comparison for Lahore & outstation travel: compare daily rates, passenger capacity, boot space, ground clearance, and motorway suitability.
+        </p>
+
+        <!-- Direct Answer / AI Summary Box -->
+        <div class="mt-8 bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 text-left shadow-sm max-w-4xl mx-auto">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-red-100 text-red-600 text-xs font-bold">⚡</span>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700">Direct Comparison Summary</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            {comp.directAnswer}
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Side-by-Side Visual Showroom -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 relative">
+        
+        <!-- Center VS Badge for Desktop -->
+        <div class="hidden md:flex absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 bg-red-600 text-white font-black text-sm rounded-full items-center justify-center shadow-lg border-4 border-slate-50 z-10">
+          VS
+        </div>
+
+        <!-- Vehicle A Card -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative bg-slate-100 aspect-16/10 flex items-center justify-center p-6 border-b border-slate-200">
+              <img 
+                src={vA.heroImage} 
+                alt={`${vA.brand} ${vA.model} Rental Lahore`}
+                class="max-h-56 max-w-full object-contain mx-auto transition-transform hover:scale-105 duration-300"
+                loading="eager"
+              />
+              <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-xs text-slate-800 text-[11px] font-bold px-2.5 py-1 rounded-md border border-slate-200 shadow-xs">
+                {vA.categoryLabel}
+              </span>
+            </div>
+
+            <div class="p-6">
+              <div class="flex justify-between items-baseline mb-2">
+                <div>
+                  <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">{vA.brand}</span>
+                  <h2 class="text-2xl font-black text-slate-900">{vA.model}</h2>
+                  <p class="text-xs text-slate-500">{vA.variant}</p>
+                </div>
+                <div class="text-right">
+                  <span class="text-[10px] text-slate-400 block uppercase font-bold">Daily Rate</span>
+                  <span class="text-xl font-extrabold text-red-600">Rs. {vA.startingPricePkr.toLocaleString()}</span>
+                  <span class="text-[10px] text-slate-500 block">/ day</span>
+                </div>
+              </div>
+
+              <!-- Quick Specs Grid -->
+              <div class="grid grid-cols-3 gap-2 py-4 border-y border-slate-100 my-4 text-center">
+                <div class="bg-slate-50 rounded-xl p-2.5">
+                  <span class="text-[10px] text-slate-400 block font-semibold">Seats</span>
+                  <span class="text-xs font-black text-slate-800">{vA.seats} Persons</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2.5">
+                  <span class="text-[10px] text-slate-400 block font-semibold">Fuel</span>
+                  <span class="text-xs font-black text-slate-800">{vA.fuelType}</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2.5">
+                  <span class="text-[10px] text-slate-400 block font-semibold">Transmission</span>
+                  <span class="text-xs font-black text-slate-800">{vA.transmission}</span>
+                </div>
+              </div>
+
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                {vA.tagline}
+              </p>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0 space-y-2">
+            <a 
+              href={`/booking/?vehicle=${vA.slug}&brand=${encodeURIComponent(vA.brand)}&model=${encodeURIComponent(vA.model)}&category=${vA.category}`}
+              class="block w-full bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs py-3 rounded-xl text-center shadow-xs transition-colors"
+            >
+              Book {vA.brand} {vA.model}
+            </a>
+            <div class="grid grid-cols-2 gap-2">
+              <a 
+                href={vA.detailUrl}
+                class="block w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs py-2.5 rounded-xl text-center border border-slate-200 transition-colors"
+              >
+                Full Specs
+              </a>
+              <a 
+                href={`https://wa.me/923216616644?text=Hi%204WHEELS%2C%20I%20am%20comparing%20the%20${encodeURIComponent(vA.brand + ' ' + vA.model)}%20and%20need%20a%20quote.`}
+                class="block w-full bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold text-xs py-2.5 rounded-xl text-center border border-emerald-200 transition-colors"
+              >
+                WhatsApp Quote
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vehicle B Card -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative bg-slate-100 aspect-16/10 flex items-center justify-center p-6 border-b border-slate-200">
+              <img 
+                src={vB.heroImage} 
+                alt={`${vB.brand} ${vB.model} Rental Lahore`}
+                class="max-h-56 max-w-full object-contain mx-auto transition-transform hover:scale-105 duration-300"
+                loading="eager"
+              />
+              <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-xs text-slate-800 text-[11px] font-bold px-2.5 py-1 rounded-md border border-slate-200 shadow-xs">
+                {vB.categoryLabel}
+              </span>
+            </div>
+
+            <div class="p-6">
+              <div class="flex justify-between items-baseline mb-2">
+                <div>
+                  <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">{vB.brand}</span>
+                  <h2 class="text-2xl font-black text-slate-900">{vB.model}</h2>
+                  <p class="text-xs text-slate-500">{vB.variant}</p>
+                </div>
+                <div class="text-right">
+                  <span class="text-[10px] text-slate-400 block uppercase font-bold">Daily Rate</span>
+                  <span class="text-xl font-extrabold text-red-600">Rs. {vB.startingPricePkr.toLocaleString()}</span>
+                  <span class="text-[10px] text-slate-500 block">/ day</span>
+                </div>
+              </div>
+
+              <!-- Quick Specs Grid -->
+              <div class="grid grid-cols-3 gap-2 py-4 border-y border-slate-100 my-4 text-center">
+                <div class="bg-slate-50 rounded-xl p-2.5">
+                  <span class="text-[10px] text-slate-400 block font-semibold">Seats</span>
+                  <span class="text-xs font-black text-slate-800">{vB.seats} Persons</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2.5">
+                  <span class="text-[10px] text-slate-400 block font-semibold">Fuel</span>
+                  <span class="text-xs font-black text-slate-800">{vB.fuelType}</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2.5">
+                  <span class="text-[10px] text-slate-400 block font-semibold">Transmission</span>
+                  <span class="text-xs font-black text-slate-800">{vB.transmission}</span>
+                </div>
+              </div>
+
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                {vB.tagline}
+              </p>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0 space-y-2">
+            <a 
+              href={`/booking/?vehicle=${vB.slug}&brand=${encodeURIComponent(vB.brand)}&model=${encodeURIComponent(vB.model)}&category=${vB.category}`}
+              class="block w-full bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs py-3 rounded-xl text-center shadow-xs transition-colors"
+            >
+              Book {vB.brand} {vB.model}
+            </a>
+            <div class="grid grid-cols-2 gap-2">
+              <a 
+                href={vB.detailUrl}
+                class="block w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs py-2.5 rounded-xl text-center border border-slate-200 transition-colors"
+              >
+                Full Specs
+              </a>
+              <a 
+                href={`https://wa.me/923216616644?text=Hi%204WHEELS%2C%20I%20am%20comparing%20the%20${encodeURIComponent(vB.brand + ' ' + vB.model)}%20and%20need%20a%20quote.`}
+                class="block w-full bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold text-xs py-2.5 rounded-xl text-center border border-emerald-200 transition-colors"
+              >
+                WhatsApp Quote
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Detailed 14-Point Specifications Delta Table -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8">
+        <div class="mb-6">
+          <span class="text-xs font-bold text-red-600 uppercase tracking-wider block">Head-to-Head Specifications</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">Side-by-Side Technical Comparison</h2>
+          <p class="text-xs text-slate-500 mt-1">Verified vehicle dimensions, passenger capacity, powertrain, and rental conditions.</p>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b-2 border-slate-200 text-slate-400 uppercase text-[11px]">
+                <th class="py-3 px-4 font-bold w-1/3">Feature / Metric</th>
+                <th class="py-3 px-4 font-bold w-1/3 text-slate-900 bg-slate-50/50">{vA.brand} {vA.model}</th>
+                <th class="py-3 px-4 font-bold w-1/3 text-slate-900 bg-slate-50/50">{vB.brand} {vB.model}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              {comp.specs.map((row) => (
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                  <td class="py-3.5 px-4 font-bold text-slate-700">
+                    {row.label}
+                    {row.winnerNote && (
+                      <span class="block text-[10px] text-slate-400 font-normal mt-0.5">{row.winnerNote}</span>
+                    )}
+                  </td>
+                  <td class={`py-3.5 px-4 font-medium ${row.winner === 'A' ? 'bg-emerald-50/60 text-emerald-950 font-bold' : 'text-slate-800'}`}>
+                    <div class="flex items-center gap-2">
+                      <span>{row.valA}</span>
+                      {row.winner === 'A' && (
+                        <span class="inline-block bg-emerald-200 text-emerald-800 text-[9px] font-black px-1.5 py-0.5 rounded uppercase">Advantage</span>
+                      )}
+                    </div>
+                  </td>
+                  <td class={`py-3.5 px-4 font-medium ${row.winner === 'B' ? 'bg-emerald-50/60 text-emerald-950 font-bold' : 'text-slate-800'}`}>
+                    <div class="flex items-center gap-2">
+                      <span>{row.valB}</span>
+                      {row.winner === 'B' && (
+                        <span class="inline-block bg-emerald-200 text-emerald-800 text-[9px] font-black px-1.5 py-0.5 rounded uppercase">Advantage</span>
+                      )}
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Verdict: Who Should Rent Which? -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-3xl p-8 sm:p-10 shadow-lg">
+        <div class="max-w-3xl mb-8">
+          <span class="text-xs font-bold text-red-400 uppercase tracking-wider block">Decision Guide</span>
+          <h2 class="text-2xl sm:text-3xl font-black mt-1">Which Vehicle Should You Rent?</h2>
+          <p class="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
+            Our expert recommendation based on rental cost, route conditions, passenger count, and road terrain in Pakistan.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Choose A Box -->
+          <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-8 h-8 rounded-lg bg-red-600 flex items-center justify-center font-black text-sm">A</span>
+              <div>
+                <h3 class="font-bold text-base text-white">Choose the {vA.brand} {vA.model} If:</h3>
+                <span class="text-[11px] text-slate-400">Rs. {vA.startingPricePkr.toLocaleString()} / day</span>
+              </div>
+            </div>
+            <ul class="space-y-2.5 text-xs text-slate-300">
+              {comp.verdicts.whoShouldPickA.map(point => (
+                <li class="flex items-start gap-2">
+                  <span class="text-red-400 font-bold">✓</span>
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
+            <div class="mt-6 pt-4 border-t border-slate-700/80">
+              <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1">Recommended Travel Routes:</span>
+              <p class="text-[11px] text-slate-300">{comp.verdicts.recommendedRoutesA.join(' • ')}</p>
+            </div>
+          </div>
+
+          <!-- Choose B Box -->
+          <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-8 h-8 rounded-lg bg-slate-700 flex items-center justify-center font-black text-sm">B</span>
+              <div>
+                <h3 class="font-bold text-base text-white">Choose the {vB.brand} {vB.model} If:</h3>
+                <span class="text-[11px] text-slate-400">Rs. {vB.startingPricePkr.toLocaleString()} / day</span>
+              </div>
+            </div>
+            <ul class="space-y-2.5 text-xs text-slate-300">
+              {comp.verdicts.whoShouldPickB.map(point => (
+                <li class="flex items-start gap-2">
+                  <span class="text-red-400 font-bold">✓</span>
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
+            <div class="mt-6 pt-4 border-t border-slate-700/80">
+              <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1">Recommended Travel Routes:</span>
+              <p class="text-[11px] text-slate-300">{comp.verdicts.recommendedRoutesB.join(' • ')}</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 text-center pt-4 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-center gap-4 text-xs text-slate-400">
+          <span>Need customized route guidance or driver verification?</span>
+          <a 
+            href="tel:+923216616644" 
+            class="text-white hover:text-red-400 font-bold underline"
+          >
+            Call 4WHEELS: 0321 6616644
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="text-center mb-8">
+        <h2 class="text-2xl font-black text-slate-900">Comparison Frequently Asked Questions</h2>
+        <p class="text-xs text-slate-500 mt-1">Key questions answered by 4WHEELS rental specialists.</p>
+      </div>
+
+      <div class="space-y-4">
+        {comp.faqs.map(faq => (
+          <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-xs">
+            <h3 class="font-bold text-slate-900 text-sm mb-2">{faq.question}</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">{faq.answer}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <CTASection />
+  </main>
+
+  <Footer />
+</body>
+</html>

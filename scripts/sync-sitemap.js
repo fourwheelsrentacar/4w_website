@@ -49,6 +49,12 @@ function getMetaForUrl(url) {
     return { priority: '0.9', changefreq: 'daily' };
   }
   if (
+    url.includes('/compare/') ||
+    url.includes('/compare-vehicles/')
+  ) {
+    return { priority: '0.85', changefreq: 'weekly' };
+  }
+  if (
     url.includes('/vehicles/') ||
     url.includes('/locations/') ||
     url.includes('/routes/') ||

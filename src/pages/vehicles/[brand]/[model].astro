@@ -11,6 +11,7 @@ import VehicleImage from '../../../components/VehicleImage.astro';
 import VehicleSeatingDiagram from '../../../components/VehicleSeatingDiagram.astro';
 
 import BreadcrumbSchema from '../../../components/BreadcrumbSchema.astro';
+import { getVehicleAlternatives } from '../../../utils/comparisonEngine';
 
 export function getStaticPaths() {
   return PAKISTAN_VEHICLE_CATALOG.map(v => ({
@@ -36,6 +37,7 @@ const breadcrumbItems = [
 
 const vehicleDailyPrice = BASE_STARTING_RATES[car.slug] || 12000;
 const vehicleHeroPhoto = car.heroPhoto || `/vehicles/catalog/${car.brandSlug}/${car.slug.replace(car.brandSlug + '-', '')}.webp`;
+const alternatives = getVehicleAlternatives(car.slug);
 
 const vehicleSchema = {
   "@context": "https://schema.org",
@@ -385,6 +387,86 @@ const vehicleSchema = {
         });
       });
     </script>
+
+    <!-- Programmatic Alternative Analyses & Competitor Comparisons -->
+    {alternatives.length > 0 && (
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-t border-slate-200">
+        <div class="mb-8">
+          <span class="text-xs font-bold text-red-600 uppercase tracking-wider block">Decision & Alternatives Matrix</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-1">
+            Top Alternatives to {car.brand} {car.model} in Lahore
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1.5 max-w-2xl">
+            Compare verified fleet alternatives based on daily rental pricing, passenger occupancy, luggage space, and motorway vs off-road clearance.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {alternatives.map((alt) => (
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-md transition-shadow p-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class={`text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md ${
+                    alt.tier === 'rival' ? 'bg-blue-50 text-blue-700 border border-blue-200' :
+                    alt.tier === 'budget' ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' :
+                    'bg-purple-50 text-purple-700 border border-purple-200'
+                  }`}>
+                    {alt.tierBadge}
+                  </span>
+                  <span class="text-[10px] font-extrabold text-slate-700 bg-slate-100 px-2 py-0.5 rounded">
+                    {alt.deltaBadge}
+                  </span>
+                </div>
+
+                <div class="h-32 bg-slate-50 rounded-xl p-3 flex items-center justify-center mb-4 border border-slate-100">
+                  <img 
+                    src={alt.vehicle.heroImage} 
+                    alt={`${alt.vehicle.brand} ${alt.vehicle.model}`} 
+                    class="max-h-24 max-w-full object-contain"
+                    loading="lazy"
+                  />
+                </div>
+
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">{alt.vehicle.brand}</span>
+                <h3 class="text-lg font-black text-slate-900 leading-tight">{alt.vehicle.model}</h3>
+                <span class="text-xs font-bold text-red-600 mt-0.5 block">Rs. {alt.vehicle.startingPricePkr.toLocaleString()} / day</span>
+
+                <div class="grid grid-cols-2 gap-2 my-3 text-[11px] text-slate-600 bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                  <div>
+                    <span class="text-slate-400 block text-[9px] uppercase font-bold">Seats</span>
+                    <span class="font-bold text-slate-800">{alt.vehicle.seats} Persons</span>
+                  </div>
+                  <div>
+                    <span class="text-slate-400 block text-[9px] uppercase font-bold">Clearance</span>
+                    <span class="font-bold text-slate-800">{alt.vehicle.groundClearance}</span>
+                  </div>
+                </div>
+
+                <p class="text-xs text-slate-600 leading-relaxed">
+                  {alt.rationale}
+                </p>
+              </div>
+
+              <div class="mt-5 pt-3 border-t border-slate-100 flex items-center gap-2">
+                <a 
+                  href={alt.compareUrl}
+                  class="flex-1 bg-red-50 hover:bg-red-100 text-red-700 font-extrabold text-xs py-2.5 rounded-xl text-center border border-red-200 transition-colors"
+                >
+                  Compare Side-by-Side →
+                </a>
+                <a 
+                  href={alt.vehicle.detailUrl}
+                  class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs px-3 py-2.5 rounded-xl text-center border border-slate-200 transition-colors"
+                  title="View vehicle details"
+                >
+                  Specs
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
 
     <CTASection />
   </main>

@@ -31,6 +31,12 @@ export default defineConfig({
           item.changefreq = 'daily';
           item.priority = 0.9;
         } else if (
+          url.includes('/compare/') ||
+          url.includes('/compare-vehicles/')
+        ) {
+          item.changefreq = 'weekly';
+          item.priority = 0.85;
+        } else if (
           url.includes('/vehicles/') ||
           url.includes('/locations/') ||
           url.includes('/routes/') ||
