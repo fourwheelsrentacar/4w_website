@@ -62,14 +62,14 @@ const articleSchema = {
   <header class="bg-gradient-to-b from-slate-50 via-white to-slate-100/60 text-slate-900 py-12 px-4 sm:px-6 lg:px-8 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <nav class="flex items-center gap-2 text-xs text-slate-500 mb-6">
-        <a href="/" class="hover:text-red-600 transition-colors">Home</a>
+        <a href="/" class="hover:text-blue-700 transition-colors">Home</a>
         <span>/</span>
-        <a href="/press/" class="hover:text-red-600 transition-colors">Press Centre</a>
+        <a href="/press/" class="hover:text-blue-700 transition-colors">Press Centre</a>
         <span>/</span>
         <span class="text-slate-800 truncate">{release.title}</span>
       </nav>
 
-      <div class="inline-block bg-red-50 text-red-600 border border-red-200 font-extrabold text-xs uppercase px-3 py-1 rounded tracking-wider mb-4">
+      <div class="inline-block bg-blue-50 text-blue-700 border border-blue-200 font-extrabold text-xs uppercase px-3 py-1 rounded tracking-wider mb-4">
         {release.category}
       </div>
 
@@ -77,7 +77,7 @@ const articleSchema = {
         {release.title}
       </h1>
 
-      <p class="text-base sm:text-xl text-red-600 font-semibold mb-6">
+      <p class="text-base sm:text-xl text-blue-700 font-semibold mb-6">
         {release.subtitle}
       </p>
 
@@ -110,7 +110,7 @@ const articleSchema = {
           </div>
           <div>
             <strong class="text-slate-900">Official Customer Care Phone:</strong>
-            <p><a href={BUSINESS_INFO.telLink} class="text-red-600 font-bold hover:underline">{BUSINESS_INFO.phoneDisplay}</a></p>
+            <p><a href={BUSINESS_INFO.telLink} class="text-blue-700 font-bold hover:underline">{BUSINESS_INFO.phoneDisplay}</a></p>
           </div>
           <div>
             <strong class="text-slate-900">Official WhatsApp:</strong>
@@ -122,7 +122,7 @@ const articleSchema = {
           </div>
         </div>
         <div class="mt-4 pt-4 border-t border-slate-200 flex flex-wrap gap-4 text-xs font-semibold">
-          <a href="/official/" class="text-red-600 hover:underline">
+          <a href="/official/" class="text-blue-700 hover:underline">
             View Official Verification Hub →
           </a>
           <a href="/locations/official/" class="text-slate-700 hover:underline">

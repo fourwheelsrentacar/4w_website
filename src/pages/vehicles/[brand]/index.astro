@@ -72,9 +72,9 @@ const breadcrumbSchema = {
     <!-- Breadcrumb Navigation -->
     <nav class="bg-slate-100/80 border-b border-slate-200 py-3 px-4 sm:px-6 lg:px-8 text-xs text-slate-500">
       <div class="max-w-7xl mx-auto flex items-center gap-2">
-        <a href="/" class="hover:text-red-600 transition-colors">Home</a>
+        <a href="/" class="hover:text-blue-700 transition-colors">Home</a>
         <span>/</span>
-        <a href="/vehicles/" class="hover:text-red-600 transition-colors">Vehicles</a>
+        <a href="/vehicles/" class="hover:text-blue-700 transition-colors">Vehicles</a>
         <span>/</span>
         <span class="font-bold text-slate-900">{brandMeta.name}</span>
       </div>
@@ -85,7 +85,7 @@ const breadcrumbSchema = {
       <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-8">
         <div class="space-y-3 max-w-3xl">
           <div class="flex items-center gap-3">
-            <span class="text-xs font-black uppercase tracking-widest text-red-600 bg-red-50 border border-red-200 px-3 py-1 rounded-full shadow-2xs">
+            <span class="text-xs font-black uppercase tracking-widest text-blue-700 bg-blue-50 border border-blue-200 px-3 py-1 rounded-full shadow-2xs">
               {brandMeta.country} Automotive
             </span>
             <span class="text-xs font-bold text-slate-500">
@@ -123,7 +123,7 @@ const breadcrumbSchema = {
               href={brandMeta.officialPakistanSource}
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-red-600 font-bold text-xs px-4 py-2.5 rounded-xl border border-slate-200 transition-colors w-full justify-center shadow-2xs"
+              class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-blue-700 font-bold text-xs px-4 py-2.5 rounded-xl border border-slate-200 transition-colors w-full justify-center shadow-2xs"
             >
               <span>Visit Official {brandMeta.name} Website</span>
               <span>↗</span>
@@ -158,7 +158,7 @@ const breadcrumbSchema = {
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {confirmedFleet.map(car => (
             <div
-              class="bg-white rounded-2xl border border-slate-200 hover:border-red-500 overflow-hidden transition-all shadow-xs hover:shadow-md flex flex-col justify-between cursor-pointer group"
+              class="bg-white rounded-2xl border border-slate-200 hover:border-blue-600 overflow-hidden transition-all shadow-xs hover:shadow-md flex flex-col justify-between cursor-pointer group"
               onclick={`if (!event.target.closest('a')) window.location.href='/vehicles/${car.brandSlug}/${car.slug}/'`}
             >
               <div>
@@ -172,7 +172,7 @@ const breadcrumbSchema = {
                     <span class="text-xs font-bold text-slate-500">{car.bodyType}</span>
                   </div>
 
-                  <h3 class="text-xl font-black text-slate-900 group-hover:text-red-600 transition-colors">{car.brand} {car.model}</h3>
+                  <h3 class="text-xl font-black text-slate-900 group-hover:text-blue-700 transition-colors">{car.brand} {car.model}</h3>
                   <p class="text-xs font-semibold text-slate-500">{car.variant}</p>
                   <p class="text-xs text-slate-600 line-clamp-2">{car.tagline}</p>
 
@@ -192,7 +192,7 @@ const breadcrumbSchema = {
               <div class="p-5 pt-0 grid grid-cols-2 gap-2">
                 <a
                   href={`/booking/?vehicle=${car.slug}&brand=${encodeURIComponent(car.brand)}&model=${encodeURIComponent(car.model)}&category=${car.category}`}
-                  class="bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs py-3 rounded-xl text-center transition-colors shadow-sm"
+                  class="bg-blue-700 hover:bg-blue-800 text-white font-extrabold text-xs py-3 rounded-xl text-center transition-colors shadow-sm"
                 >
                   Book Your Trip
                 </a>
@@ -244,7 +244,7 @@ const breadcrumbSchema = {
                     <span class="text-xs font-bold text-slate-500">{car.bodyType}</span>
                   </div>
 
-                  <h3 class="text-xl font-black text-slate-900 group-hover:text-red-600 transition-colors">{car.brand} {car.model}</h3>
+                  <h3 class="text-xl font-black text-slate-900 group-hover:text-blue-700 transition-colors">{car.brand} {car.model}</h3>
                   <p class="text-xs font-semibold text-slate-500">{car.variant}</p>
                   <p class="text-xs text-slate-600 line-clamp-2">{car.tagline}</p>
 
@@ -272,7 +272,7 @@ const breadcrumbSchema = {
                 </a>
                 <a
                   href={`/booking/?vehicle=${car.slug}&brand=${encodeURIComponent(car.brand)}&model=${encodeURIComponent(car.model)}&category=${car.category}`}
-                  class="bg-slate-900 hover:bg-red-600 text-white font-extrabold text-xs py-3 rounded-xl text-center transition-colors shadow-xs"
+                  class="bg-slate-900 hover:bg-blue-700 text-white font-extrabold text-xs py-3 rounded-xl text-center transition-colors shadow-xs"
                 >
                   Request Model
                 </a>

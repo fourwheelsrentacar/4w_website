@@ -65,7 +65,7 @@ const servicePages = [
   <section class="bg-gradient-to-b from-slate-50 via-white to-slate-100/60 text-slate-900 py-12 md:py-16 border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
-        <span class="bg-red-50 text-red-600 border border-red-200 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider mb-3 inline-block">
+        <span class="bg-blue-50 text-blue-700 border border-blue-200 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider mb-3 inline-block">
           Complete Site Directory
         </span>
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight mb-4">
@@ -122,7 +122,7 @@ const servicePages = [
           <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
             {mainPages.map(page => (
               <li>
-                <a href={page.path} class="text-slate-700 hover:text-red-600 font-medium transition-colors block py-1">
+                <a href={page.path} class="text-slate-700 hover:text-blue-700 font-medium transition-colors block py-1">
                   • {page.name}
                 </a>
               </li>
@@ -138,7 +138,7 @@ const servicePages = [
           <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
             {servicePages.map(page => (
               <li>
-                <a href={page.path} class="text-slate-700 hover:text-red-600 font-medium transition-colors block py-1">
+                <a href={page.path} class="text-slate-700 hover:text-blue-700 font-medium transition-colors block py-1">
                   • {page.name}
                 </a>
               </li>
@@ -155,32 +155,32 @@ const servicePages = [
             <h2 class="text-xl font-black text-slate-900 flex items-center gap-2">
               <span>📍</span> Service Locations & Hubs
             </h2>
-            <a href="/locations/" class="text-xs font-bold text-red-600 hover:underline">View All Locations →</a>
+            <a href="/locations/" class="text-xs font-bold text-blue-700 hover:underline">View All Locations →</a>
           </div>
           <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
             <li>
-              <a href="/rent-a-car-johar-town-lahore/" class="text-slate-900 hover:text-red-600 font-bold block py-1">
+              <a href="/rent-a-car-johar-town-lahore/" class="text-slate-900 hover:text-blue-700 font-bold block py-1">
                 ⭐ Johar Town, Lahore (Head Office)
               </a>
             </li>
             <li>
-              <a href="/rent-a-car-dha-lahore/" class="text-slate-900 hover:text-red-600 font-bold block py-1">
+              <a href="/rent-a-car-dha-lahore/" class="text-slate-900 hover:text-blue-700 font-bold block py-1">
                 ⭐ DHA Lahore (Phases 1–9)
               </a>
             </li>
             <li>
-              <a href="/rent-a-car-gulberg-lahore/" class="text-slate-900 hover:text-red-600 font-bold block py-1">
+              <a href="/rent-a-car-gulberg-lahore/" class="text-slate-900 hover:text-blue-700 font-bold block py-1">
                 ⭐ Gulberg, Lahore (MM Alam)
               </a>
             </li>
             <li>
-              <a href="/rent-a-car-bahria-town-lahore/" class="text-slate-900 hover:text-red-600 font-bold block py-1">
+              <a href="/rent-a-car-bahria-town-lahore/" class="text-slate-900 hover:text-blue-700 font-bold block py-1">
                 ⭐ Bahria Town, Lahore
               </a>
             </li>
             {locations.map(loc => (
               <li>
-                <a href={`/locations/${loc.slug}/`} class="text-slate-700 hover:text-red-600 font-medium transition-colors block py-1">
+                <a href={`/locations/${loc.slug}/`} class="text-slate-700 hover:text-blue-700 font-medium transition-colors block py-1">
                   • {loc.city} ({loc.province})
                 </a>
               </li>
@@ -194,12 +194,12 @@ const servicePages = [
             <h2 class="text-xl font-black text-slate-900 flex items-center gap-2">
               <span>🛣️</span> Verified Intercity Routes
             </h2>
-            <a href="/routes/" class="text-xs font-bold text-red-600 hover:underline">View All Routes →</a>
+            <a href="/routes/" class="text-xs font-bold text-blue-700 hover:underline">View All Routes →</a>
           </div>
           <ul class="space-y-2 text-xs">
             {routes.map(r => (
               <li class="flex items-center justify-between border-b border-slate-100 pb-2 last:border-0">
-                <a href={`/routes/${r.slug}/`} class="text-slate-800 hover:text-red-600 font-medium transition-colors">
+                <a href={`/routes/${r.slug}/`} class="text-slate-800 hover:text-blue-700 font-medium transition-colors">
                   • {r.title}
                 </a>
                 <span class="text-slate-500 font-mono text-[11px]">{r.distanceKm} km &bull; {r.motorway}</span>
@@ -215,14 +215,14 @@ const servicePages = [
           <h2 class="text-xl font-black text-slate-900 flex items-center gap-2">
             <span>🚘</span> Vehicle Fleet Catalog ({PAKISTAN_VEHICLE_CATALOG.length} Models across {brands.length} Brands)
           </h2>
-          <a href="/vehicles/" class="text-xs font-bold text-red-600 hover:underline">Full Vehicle Index →</a>
+          <a href="/vehicles/" class="text-xs font-bold text-blue-700 hover:underline">Full Vehicle Index →</a>
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-3 mb-6">
           {brands.map(b => (
             <a
               href={`/vehicles/${b.slug}/`}
-              class="bg-white p-2.5 rounded-xl border border-slate-200 text-center hover:border-red-500 hover:shadow-sm transition-all"
+              class="bg-white p-2.5 rounded-xl border border-slate-200 text-center hover:border-blue-600 hover:shadow-sm transition-all"
             >
               <p class="font-extrabold text-slate-900 text-xs">{b.name}</p>
               <p class="text-[10px] text-slate-500">{b.country}</p>
@@ -236,7 +236,7 @@ const servicePages = [
             {PAKISTAN_VEHICLE_CATALOG.map(v => (
               <a
                 href={`/vehicles/${v.brandSlug}/${v.slug}/`}
-                class="text-slate-700 hover:text-red-600 py-1 truncate"
+                class="text-slate-700 hover:text-blue-700 py-1 truncate"
                 title={`${v.brand} ${v.model}`}
               >
                 • {v.brand} {v.model} ({v.bodyType})
@@ -252,13 +252,13 @@ const servicePages = [
           <h2 class="text-xl font-black text-slate-900 flex items-center gap-2">
             <span>⚖️</span> Head-to-Head Vehicle Comparisons ({curatedComparisons.length} Guides)
           </h2>
-          <a href="/compare-vehicles/" class="text-xs font-bold text-red-600 hover:underline">Compare Vehicles Hub →</a>
+          <a href="/compare-vehicles/" class="text-xs font-bold text-blue-700 hover:underline">Compare Vehicles Hub →</a>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-xs">
           {curatedComparisons.map(c => (
             <a
               href={`/compare/${c.slug}/`}
-              class="text-slate-700 hover:text-red-600 py-1 flex items-center justify-between border-b border-slate-100 last:border-0"
+              class="text-slate-700 hover:text-blue-700 py-1 flex items-center justify-between border-b border-slate-100 last:border-0"
             >
               <span>• {c.vehicleA.model} vs {c.vehicleB.model}</span>
               <span class="text-[10px] text-slate-400">{c.segment}</span>

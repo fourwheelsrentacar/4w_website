@@ -22,8 +22,8 @@ Derived directly from the owner-supplied official Facebook page assets and verif
 
 | Variable Token | Color Name | HEX Code | Primary Application |
 | :--- | :--- | :--- | :--- |
-| `--brand-primary` | 4WHEELS Red | `#E0121A` | Primary brand logos, primary CTA buttons, active navigation states, badges |
-| `--brand-primary-hover` | Deep Crimson | `#B80C13` | Hover states for red CTA buttons |
+| `--brand-primary` | 4WHEELS Royal Blue | `#1D4ED8` | Primary brand logos, primary CTA buttons, active navigation states, badges |
+| `--brand-primary-hover` | Deep Sapphire | `#1E40AF` | Hover states for primary blue CTA buttons |
 | `--brand-secondary` | Slate Navy | `#0F172A` | Header/Footer background, dark section blocks, high-contrast typography |
 | `--brand-accent` | Amber Gold | `#F59E0B` | Plan My Trip CTAs, highlighted notices, rating stars |
 | `--brand-bg` | Pure White | `#FFFFFF` | Default page background |
@@ -40,7 +40,7 @@ Derived directly from the owner-supplied official Facebook page assets and verif
 ---
 
 ## 3. Logo Usage & Specifications
-- **Primary Logo Block**: Red background box (`#E0121A`) with bold, white, extra-bold sans-serif uppercase text `4WHEELS`, accompanied by text `Rent a Car Lahore`.
+- **Primary Logo Block**: Royal Sapphire Blue background box (`#1D4ED8`) with bold, white, extra-bold sans-serif uppercase text `4WHEELS`, accompanied by text `Rent a Car Lahore`.
 - **Minimum Display Size**:
   - Web Header: Height 32px (Desktop), 28px (Mobile)
   - Favicon / Touch Icon: 32x32px SVG (`/public/favicon.svg`)

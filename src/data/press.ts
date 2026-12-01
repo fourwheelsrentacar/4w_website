@@ -39,10 +39,10 @@ export const PRESS_RELEASES: PressRelease[] = [
       </p>
 
       <ul class="list-disc pl-6 space-y-2 mb-6 text-slate-700">
-        <li><strong>Official Website:</strong> <a href="https://www.4wheelspk.com/" class="text-red-600 font-bold hover:underline">https://www.4wheelspk.com/</a></li>
-        <li><strong>Official Booking Configurator:</strong> <a href="/booking/" class="text-red-600 font-bold hover:underline">https://www.4wheelspk.com/booking/</a></li>
-        <li><strong>Official Fleet Catalog:</strong> <a href="/fleet/" class="text-red-600 font-bold hover:underline">https://www.4wheelspk.com/fleet/</a></li>
-        <li><strong>Official Verification Hub:</strong> <a href="/official/" class="text-red-600 font-bold hover:underline">https://www.4wheelspk.com/official/</a></li>
+        <li><strong>Official Website:</strong> <a href="https://www.4wheelspk.com/" class="text-blue-700 font-bold hover:underline">https://www.4wheelspk.com/</a></li>
+        <li><strong>Official Booking Configurator:</strong> <a href="/booking/" class="text-blue-700 font-bold hover:underline">https://www.4wheelspk.com/booking/</a></li>
+        <li><strong>Official Fleet Catalog:</strong> <a href="/fleet/" class="text-blue-700 font-bold hover:underline">https://www.4wheelspk.com/fleet/</a></li>
+        <li><strong>Official Verification Hub:</strong> <a href="/official/" class="text-blue-700 font-bold hover:underline">https://www.4wheelspk.com/official/</a></li>
         <li><strong>Official Customer Support Phone:</strong> 0321 6616644 / +92 321 6616644</li>
         <li><strong>Official WhatsApp Support:</strong> +92 321 6616644</li>
         <li><strong>Official Email:</strong> 4wheels44@gmail.com</li>
@@ -92,7 +92,7 @@ export const PRESS_RELEASES: PressRelease[] = [
       </p>
 
       <ul class="list-disc pl-6 space-y-2 mb-6 text-slate-700">
-        <li><strong>Official Website:</strong> <a href="https://www.4wheelspk.com/" class="text-red-600 font-bold hover:underline">www.4wheelspk.com</a></li>
+        <li><strong>Official Website:</strong> <a href="https://www.4wheelspk.com/" class="text-blue-700 font-bold hover:underline">www.4wheelspk.com</a></li>
         <li><strong>Official Customer Care Line:</strong> <strong>0321 6616644</strong></li>
         <li><strong>Official WhatsApp Line:</strong> <strong>+92 321 6616644</strong></li>
         <li><strong>Official Head Office:</strong> Johar Town Phase 1, Lahore, Pakistan</li>
@@ -138,7 +138,7 @@ export const PRESS_RELEASES: PressRelease[] = [
       </p>
 
       <ul class="list-disc pl-6 space-y-2 mb-6 text-slate-700">
-        <li><strong>Official Verification Hub:</strong> <a href="/official/" class="text-red-600 font-bold hover:underline">www.4wheelspk.com/official/</a></li>
+        <li><strong>Official Verification Hub:</strong> <a href="/official/" class="text-blue-700 font-bold hover:underline">www.4wheelspk.com/official/</a></li>
         <li><strong>Official Customer Care Phone:</strong> <strong>0321 6616644</strong></li>
         <li><strong>Official Customer Care WhatsApp:</strong> <strong>+92 321 6616644</strong></li>
       </ul>
@@ -176,7 +176,7 @@ export const PRESS_RELEASES: PressRelease[] = [
         <li><strong>Official Phone / Voice Support:</strong> 0321 6616644 / +92 321 6616644</li>
         <li><strong>Official WhatsApp Support:</strong> +92 321 6616644</li>
         <li><strong>Official Email:</strong> 4wheels44@gmail.com</li>
-        <li><strong>Official Facebook Page:</strong> <a href="https://www.facebook.com/4wheelrentacar/" target="_blank" rel="noopener noreferrer" class="text-red-600 font-bold hover:underline">facebook.com/4wheelrentacar/</a></li>
+        <li><strong>Official Facebook Page:</strong> <a href="https://www.facebook.com/4wheelrentacar/" target="_blank" rel="noopener noreferrer" class="text-blue-700 font-bold hover:underline">facebook.com/4wheelrentacar/</a></li>
         <li><strong>Official Production Website:</strong> https://www.4wheelspk.com</li>
       </ul>
 
@@ -232,7 +232,7 @@ export const PRESS_RELEASES: PressRelease[] = [
       <ul class="list-disc pl-6 space-y-2 mb-6 text-slate-700">
         <li>Check the browser address bar to confirm the domain is <strong>www.4wheelspk.com</strong>.</li>
         <li>Verify contact buttons open direct calls to <strong>0321 6616644</strong> or WhatsApp messages to <strong>+92 321 6616644</strong>.</li>
-        <li>Access our interactive booking configurator at <a href="/booking/" class="text-red-600 font-bold hover:underline">/booking/</a> or Trip Planner at <a href="/trip-planner/" class="text-red-600 font-bold hover:underline">/trip-planner/</a>.</li>
+        <li>Access our interactive booking configurator at <a href="/booking/" class="text-blue-700 font-bold hover:underline">/booking/</a> or Trip Planner at <a href="/trip-planner/" class="text-blue-700 font-bold hover:underline">/trip-planner/</a>.</li>
       </ul>
     `
   },
@@ -268,7 +268,7 @@ export const PRESS_RELEASES: PressRelease[] = [
 
       <h2 class="text-xl font-bold text-slate-900 mt-8 mb-4">2. Confirm Booking Quotation Details</h2>
       <p class="mb-4 text-slate-700">
-        Official quotations include rental duration, start/end dates, selected rental mode (Self-Drive or With Driver), and structured WhatsApp summaries generated from our official website at <a href="/booking/" class="text-red-600 font-bold hover:underline">/booking/</a>.
+        Official quotations include rental duration, start/end dates, selected rental mode (Self-Drive or With Driver), and structured WhatsApp summaries generated from our official website at <a href="/booking/" class="text-blue-700 font-bold hover:underline">/booking/</a>.
       </p>
 
       <h2 class="text-xl font-bold text-slate-900 mt-8 mb-4">3. Verify Payment Instructions</h2>
@@ -278,7 +278,7 @@ export const PRESS_RELEASES: PressRelease[] = [
 
       <h2 class="text-xl font-bold text-slate-900 mt-8 mb-4">4. Confirm Head Office Location</h2>
       <p class="mb-6 text-slate-700">
-        4WHEELS Rent a Car operates its official head office exclusively at <strong>Plot number 5, Block F1, Johar Town Phase 1, Lahore</strong>. Any claimed branch or franchise in other cities or areas should be verified via our <a href="/official/" class="text-red-600 font-bold hover:underline">Official Verification Hub</a>.
+        4WHEELS Rent a Car operates its official head office exclusively at <strong>Plot number 5, Block F1, Johar Town Phase 1, Lahore</strong>. Any claimed branch or franchise in other cities or areas should be verified via our <a href="/official/" class="text-blue-700 font-bold hover:underline">Official Verification Hub</a>.
       </p>
     `
   },
@@ -325,7 +325,7 @@ export const PRESS_RELEASES: PressRelease[] = [
 
       <h2 class="text-xl font-bold text-slate-900 mt-8 mb-4">Inquiries &amp; Pre-Launch Information</h2>
       <p class="mb-6 text-slate-700">
-        For inquiries regarding vehicle emission testing or fleet pre-inspections, contact official 4WHEELS customer care at <strong>0321 6616644</strong> or visit the <a href="/official/" class="text-red-600 font-bold hover:underline">4WHEELS Official Verification Hub</a>.
+        For inquiries regarding vehicle emission testing or fleet pre-inspections, contact official 4WHEELS customer care at <strong>0321 6616644</strong> or visit the <a href="/official/" class="text-blue-700 font-bold hover:underline">4WHEELS Official Verification Hub</a>.
       </p>
     `
   }

@@ -25,13 +25,13 @@ const advisories = PRESS_RELEASES.filter(p => p.category === 'Customer Advisory'
   <!-- Hero Section -->
   <section class="bg-gradient-to-b from-slate-50 via-white to-slate-100/60 text-slate-900 py-16 px-4 sm:px-6 lg:px-8 border-b border-slate-200">
     <div class="max-w-4xl mx-auto text-center">
-      <div class="inline-block bg-red-600 text-white font-extrabold text-xs uppercase px-3.5 py-1 rounded-full tracking-wider mb-4 shadow-sm">
+      <div class="inline-block bg-blue-700 text-white font-extrabold text-xs uppercase px-3.5 py-1 rounded-full tracking-wider mb-4 shadow-sm">
         Official Brand Verification Hub
       </div>
       <h1 class="text-3xl sm:text-5xl font-black tracking-tight mb-4 text-slate-900">
         Official 4WHEELS Rent a Car
       </h1>
-      <p class="text-lg sm:text-xl text-red-600 font-semibold mb-6">
+      <p class="text-lg sm:text-xl text-blue-700 font-semibold mb-6">
         Serving Lahore Since 2008
       </p>
       <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">
@@ -77,13 +77,13 @@ const advisories = PRESS_RELEASES.filter(p => p.category === 'Customer Advisory'
       <!-- Official Details Card -->
       <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
         <h2 class="text-2xl font-black text-slate-900 mb-6 pb-3 border-b border-slate-200 flex items-center gap-2">
-          <span class="text-red-600">✓</span> Authoritative Official Channels
+          <span class="text-blue-700">✓</span> Authoritative Official Channels
         </h2>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm">
           <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 shadow-2xs">
             <span class="text-slate-500 font-bold uppercase text-[10px] block mb-1">Official Website</span>
-            <a href="https://www.4wheelspk.com/" class="text-red-600 font-extrabold text-base hover:underline break-all">
+            <a href="https://www.4wheelspk.com/" class="text-blue-700 font-extrabold text-base hover:underline break-all">
               https://www.4wheelspk.com/
             </a>
           </div>
@@ -104,7 +104,7 @@ const advisories = PRESS_RELEASES.filter(p => p.category === 'Customer Advisory'
 
           <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 shadow-2xs">
             <span class="text-slate-500 font-bold uppercase text-[10px] block mb-1">Official Phone & Voice</span>
-            <a href="tel:+923216616644" class="text-red-600 font-extrabold text-base hover:underline">
+            <a href="tel:+923216616644" class="text-blue-700 font-extrabold text-base hover:underline">
               0321 6616644
             </a>
             <span class="text-slate-500 text-xs block">(International: +92 321 6616644)</span>
@@ -171,7 +171,7 @@ const advisories = PRESS_RELEASES.filter(p => p.category === 'Customer Advisory'
           <div class="text-xl">📋</div>
           <h3 class="text-base font-black text-slate-900">VERIFY A BOOKING</h3>
           <p class="text-xs text-slate-600 leading-relaxed">
-            Confirm that your booking was configured through <a href="/booking/" class="text-red-600 font-bold hover:underline">/booking/</a> or directly confirmed by 4WHEELS Customer Care at 0321 6616644.
+            Confirm that your booking was configured through <a href="/booking/" class="text-blue-700 font-bold hover:underline">/booking/</a> or directly confirmed by 4WHEELS Customer Care at 0321 6616644.
           </p>
         </div>
 
@@ -196,7 +196,7 @@ const advisories = PRESS_RELEASES.filter(p => p.category === 'Customer Advisory'
       <!-- Physical Showroom & Fleet Ground Verification Gallery -->
       <div class="bg-white border border-slate-200 p-6 sm:p-8 rounded-3xl space-y-6 shadow-sm">
         <div class="border-b border-slate-200 pb-4">
-          <span class="text-xs font-bold text-red-600 uppercase tracking-widest block mb-1">Physical Verification</span>
+          <span class="text-xs font-bold text-blue-700 uppercase tracking-widest block mb-1">Physical Verification</span>
           <h3 class="text-xl sm:text-2xl font-black text-slate-900">
             Authentic Photographs of Our Johar Town Head Office & Fleet
           </h3>
@@ -305,24 +305,24 @@ const advisories = PRESS_RELEASES.filter(p => p.category === 'Customer Advisory'
           <h3 class="text-lg font-black text-slate-900 uppercase tracking-wider">
             📢 LATEST CUSTOMER ADVISORIES
           </h3>
-          <a href="/press/" class="text-xs font-bold text-red-600 hover:underline">View Press Centre →</a>
+          <a href="/press/" class="text-xs font-bold text-blue-700 hover:underline">View Press Centre →</a>
         </div>
 
         <div class="space-y-4">
           {advisories.map(adv => (
             <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-1.5 shadow-2xs">
               <div class="flex items-center justify-between text-[11px] text-slate-500">
-                <span class="bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded font-bold uppercase">{adv.category}</span>
+                <span class="bg-blue-50 text-blue-800 border border-blue-200 px-2 py-0.5 rounded font-bold uppercase">{adv.category}</span>
                 <span>{adv.datePublished}</span>
               </div>
-              <h4 class="text-sm sm:text-base font-black text-slate-900 hover:text-red-600 transition-colors">
+              <h4 class="text-sm sm:text-base font-black text-slate-900 hover:text-blue-700 transition-colors">
                 <a href={`/press/${adv.slug}/`}>{adv.title}</a>
               </h4>
               <p class="text-xs text-slate-600 leading-relaxed line-clamp-2">
                 {adv.summary}
               </p>
               <div class="pt-2">
-                <a href={`/press/${adv.slug}/`} class="text-xs font-bold text-red-600 hover:underline inline-flex items-center gap-1">
+                <a href={`/press/${adv.slug}/`} class="text-xs font-bold text-blue-700 hover:underline inline-flex items-center gap-1">
                   <span>Read Official Advisory</span>
                   <span>→</span>
                 </a>

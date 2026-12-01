@@ -5,11 +5,11 @@ export default {
     extend: {
       colors: {
         brand: {
-          primary: '#e0121a',
-          dark: '#111827',
-          secondary: '#0f172a',
+          primary: '#1d4ed8',
+          dark: '#0f172a',
+          secondary: '#1e3a8a',
           accent: '#25d366',
-          light: '#f8fafc',
+          light: '#ffffff',
         }
       }
     },

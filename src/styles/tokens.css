@@ -1,8 +1,8 @@
 :root {
-  /* Brand Identity Tokens - Derived from 4WHEELS Facebook Asset & Official Logo */
-  --brand-primary: #e0121a;       /* Primary Red */
-  --brand-primary-hover: #b80c13; /* Primary Red Hover */
-  --brand-secondary: #0f172a;     /* Deep Slate / Dark Navy Backgrounds */
+  /* Brand Identity Tokens - Luxury Blue & White Executive Kit */
+  --brand-primary: #1d4ed8;       /* Royal Sapphire Blue */
+  --brand-primary-hover: #1e40af; /* Deep Sapphire Hover */
+  --brand-secondary: #0f172a;     /* Executive Deep Navy */
   --brand-accent: #f59e0b;        /* Amber Accent / Gold Badging */
 
   --brand-bg: #ffffff;            /* Light Surface Background */

@@ -30,22 +30,22 @@
       <div id="search-quick-links">
         <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Popular Searches & Brands</p>
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs sm:text-sm">
-          <a href="/vehicles/toyota/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-red-50 border border-slate-200 hover:border-red-300 text-slate-700 hover:text-red-700 font-semibold transition-all block">
+          <a href="/vehicles/toyota/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 text-slate-700 hover:text-blue-800 font-semibold transition-all block">
             🚗 Toyota Brand Page
           </a>
-          <a href="/vehicles/byd/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-red-50 border border-slate-200 hover:border-red-300 text-slate-700 hover:text-red-700 font-semibold transition-all block">
+          <a href="/vehicles/byd/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 text-slate-700 hover:text-blue-800 font-semibold transition-all block">
             ⚡ BYD EV Vehicles
           </a>
-          <a href="/vehicles/kia/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-red-50 border border-slate-200 hover:border-red-300 text-slate-700 hover:text-red-700 font-semibold transition-all block">
+          <a href="/vehicles/kia/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 text-slate-700 hover:text-blue-800 font-semibold transition-all block">
             🚘 Kia Vehicles & Carnival
           </a>
-          <a href="/routes/lahore-to-islamabad/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-red-50 border border-slate-200 hover:border-red-300 text-slate-700 hover:text-red-700 font-semibold transition-all block">
+          <a href="/routes/lahore-to-islamabad/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 text-slate-700 hover:text-blue-800 font-semibold transition-all block">
             🛣️ Lahore to Islamabad
           </a>
-          <a href="/trip-planner/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-red-50 border border-slate-200 hover:border-red-300 text-slate-700 hover:text-red-700 font-semibold transition-all block">
+          <a href="/trip-planner/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 text-slate-700 hover:text-blue-800 font-semibold transition-all block">
             🧭 Trip Planner
           </a>
-          <a href="/self-drive-car-rental-lahore/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-red-50 border border-slate-200 hover:border-red-300 text-slate-700 hover:text-red-700 font-semibold transition-all block">
+          <a href="/self-drive-car-rental-lahore/" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 text-slate-700 hover:text-blue-800 font-semibold transition-all block">
             🔑 Self Drive Lahore
           </a>
         </div>
@@ -224,12 +224,12 @@
         for (const [type, items] of Object.entries(grouped)) {
           html += `
             <div>
-              <p class="text-xs font-black uppercase tracking-wider text-red-600 mb-2">${type}</p>
+              <p class="text-xs font-black uppercase tracking-wider text-blue-700 mb-2">${type}</p>
               <div class="space-y-1.5">
                 ${items.map(i => `
-                  <a href="${i.url}" class="block p-3 rounded-xl bg-slate-50 hover:bg-red-50/70 border border-slate-200 hover:border-red-300 text-slate-800 hover:text-red-700 font-semibold text-sm transition-all flex justify-between items-center shadow-xs">
+                  <a href="${i.url}" class="block p-3 rounded-xl bg-slate-50 hover:bg-blue-50/70 border border-slate-200 hover:border-blue-300 text-slate-800 hover:text-blue-800 font-semibold text-sm transition-all flex justify-between items-center shadow-xs">
                     <span>${i.title}</span>
-                    <span class="text-xs text-red-600 font-bold">→</span>
+                    <span class="text-xs text-blue-700 font-bold">→</span>
                   </a>
                 `).join('')}
               </div>

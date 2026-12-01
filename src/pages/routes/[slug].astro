@@ -45,9 +45,9 @@ const waContextUrl = getContextualWhatsAppUrl({
     <!-- Breadcrumbs -->
     <nav class="bg-white border-b border-slate-200 py-3 px-4 sm:px-6 lg:px-8 text-xs text-slate-500" aria-label="Breadcrumb">
       <div class="max-w-5xl mx-auto flex items-center space-x-2">
-        <a href="/" class="hover:text-red-600 transition-colors">Home</a>
+        <a href="/" class="hover:text-blue-700 transition-colors">Home</a>
         <span>›</span>
-        <a href="/routes/" class="hover:text-red-600 transition-colors">Routes</a>
+        <a href="/routes/" class="hover:text-blue-700 transition-colors">Routes</a>
         <span>›</span>
         <span class="text-slate-800 font-semibold truncate">{route.origin} to {route.destination}</span>
       </div>
@@ -76,7 +76,7 @@ const waContextUrl = getContextualWhatsAppUrl({
           </a>
           <a
             href="/booking/"
-            class="bg-red-600 hover:bg-red-700 text-white font-extrabold px-6 py-3 rounded-xl transition-all shadow-md text-xs sm:text-sm uppercase tracking-wide flex items-center gap-2"
+            class="bg-blue-700 hover:bg-blue-800 text-white font-extrabold px-6 py-3 rounded-xl transition-all shadow-md text-xs sm:text-sm uppercase tracking-wide flex items-center gap-2"
           >
             <span>🚗 BOOK YOUR TRIP</span>
           </a>
@@ -136,7 +136,7 @@ const waContextUrl = getContextualWhatsAppUrl({
         </h2>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
           {route.recommendedVehicles.map(v => (
-            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 text-center font-bold text-slate-800 hover:border-red-500 transition-colors">
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 text-center font-bold text-slate-800 hover:border-blue-600 transition-colors">
               {v}
             </div>
           ))}

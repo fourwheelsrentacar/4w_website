@@ -94,9 +94,9 @@ const isCoaster = vehicle.slug === 'toyota-coaster';
   <!-- Breadcrumb -->
   <nav class="bg-slate-100/80 border-b border-slate-200 py-3 text-xs font-semibold text-slate-500">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-2">
-      <a href="/" class="hover:text-red-600">Home</a>
+      <a href="/" class="hover:text-blue-700">Home</a>
       <span>/</span>
-      <a href="/fleet/" class="hover:text-red-600">Fleet</a>
+      <a href="/fleet/" class="hover:text-blue-700">Fleet</a>
       <span>/</span>
       <span class="text-slate-900 font-bold">{vehicle.manufacturer} {vehicle.model}</span>
     </div>
@@ -126,7 +126,7 @@ const isCoaster = vehicle.slug === 'toyota-coaster';
                 {vehicle.category}
               </span>
               {vehicle.engineCc && (
-                <span class="bg-red-600 text-white text-xs font-black px-3 py-1.5 rounded-lg tracking-wider shadow-sm">
+                <span class="bg-blue-700 text-white text-xs font-black px-3 py-1.5 rounded-lg tracking-wider shadow-sm">
                   {vehicle.engineCc}
                 </span>
               )}
@@ -166,7 +166,7 @@ const isCoaster = vehicle.slug === 'toyota-coaster';
                   </span>
                   <span class="text-xs text-slate-500">({vehicle.colors.length} Verified Colors)</span>
                 </div>
-                <span class="text-xs font-bold text-red-600" id="detail-active-color-name">
+                <span class="text-xs font-bold text-blue-700" id="detail-active-color-name">
                   Selected: {vehicle.colors[0]}
                 </span>
               </div>
@@ -180,7 +180,7 @@ const isCoaster = vehicle.slug === 'toyota-coaster';
                       type="button"
                       class={`detail-color-btn flex items-center gap-2 px-3 py-2 rounded-xl border text-xs font-bold transition-all ${
                         idx === 0
-                          ? 'bg-red-50 border-red-500 text-slate-900 ring-2 ring-red-500/80 shadow-xs'
+                          ? 'bg-blue-50 border-blue-600 text-slate-900 ring-2 ring-blue-600/80 shadow-xs'
                           : 'bg-slate-50 border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-white'
                       }`}
                       data-color-name={c}
@@ -192,7 +192,7 @@ const isCoaster = vehicle.slug === 'toyota-coaster';
                       ></span>
                       <span>{c}</span>
                       {dedicatedImg && (
-                        <span class="text-[9px] bg-red-600 text-white px-1.5 py-0.2 rounded font-extrabold uppercase shadow-2xs">
+                        <span class="text-[9px] bg-blue-700 text-white px-1.5 py-0.2 rounded font-extrabold uppercase shadow-2xs">
                           Photo
                         </span>
                       )}
@@ -261,7 +261,7 @@ const isCoaster = vehicle.slug === 'toyota-coaster';
                   href={vehicle.officialManufacturerUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-red-600 font-bold text-xs px-4 py-2.5 rounded-xl border border-slate-200 transition-colors"
+                  class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-blue-700 font-bold text-xs px-4 py-2.5 rounded-xl border border-slate-200 transition-colors"
                 >
                   <span>VIEW OFFICIAL {vehicle.manufacturer.toUpperCase()} MODEL DETAILS</span>
                   <span>↗</span>
@@ -280,7 +280,7 @@ const isCoaster = vehicle.slug === 'toyota-coaster';
           <div class="bg-white rounded-2xl border border-slate-200 p-6 sticky top-24 space-y-5 shadow-sm">
 
             <div>
-              <span class="text-[10px] font-black uppercase tracking-widest text-red-600">{vehicle.manufacturer}</span>
+              <span class="text-[10px] font-black uppercase tracking-widest text-blue-700">{vehicle.manufacturer}</span>
               <h1 class="text-3xl font-black text-slate-900 tracking-tight mt-0.5">
                 {vehicle.model}
               </h1>
@@ -290,9 +290,9 @@ const isCoaster = vehicle.slug === 'toyota-coaster';
             </div>
 
             {vehicle.startingPricePkr && (
-              <div class="bg-gradient-to-r from-red-50 via-slate-50 to-white border border-red-200 rounded-xl p-3.5 flex items-center justify-between shadow-2xs">
+              <div class="bg-gradient-to-r from-red-50 via-slate-50 to-white border border-blue-200 rounded-xl p-3.5 flex items-center justify-between shadow-2xs">
                 <div>
-                  <span class="text-[10px] uppercase font-bold text-red-600 tracking-wider block">Indicative Daily Rate</span>
+                  <span class="text-[10px] uppercase font-bold text-blue-700 tracking-wider block">Indicative Daily Rate</span>
                   <div class="text-xl font-black text-slate-900">
                     From PKR {vehicle.startingPricePkr.toLocaleString()}
                     <span class="text-xs font-normal text-slate-500"> / day</span>
@@ -387,7 +387,7 @@ const isCoaster = vehicle.slug === 'toyota-coaster';
               <a
                 id="detail-book-cta"
                 href={`/booking/?vehicle=${vehicle.slug}&brand=${encodeURIComponent(vehicle.manufacturer)}&model=${encodeURIComponent(vehicle.model)}&category=${vehicle.category}&color=${encodeURIComponent(vehicle.colors?.[0] || 'Standard')}`}
-                class="w-full bg-red-600 hover:bg-red-700 text-white font-extrabold text-base py-4 rounded-xl text-center block shadow-md transition-all"
+                class="w-full bg-blue-700 hover:bg-blue-800 text-white font-extrabold text-base py-4 rounded-xl text-center block shadow-md transition-all"
               >
                 Book Your Trip
               </a>
@@ -427,11 +427,11 @@ const isCoaster = vehicle.slug === 'toyota-coaster';
 
         // 1. Update button styling
         colorButtons.forEach(b => {
-          b.classList.remove('bg-red-50', 'border-red-500', 'text-slate-900', 'ring-2', 'ring-red-500/80', 'shadow-xs');
+          b.classList.remove('bg-blue-50', 'border-blue-600', 'text-slate-900', 'ring-2', 'ring-blue-600/80', 'shadow-xs');
           b.classList.add('bg-slate-50', 'border-slate-200', 'text-slate-700');
         });
         btn.classList.remove('bg-slate-50', 'border-slate-200', 'text-slate-700');
-        btn.classList.add('bg-red-50', 'border-red-500', 'text-slate-900', 'ring-2', 'ring-red-500/80', 'shadow-xs');
+        btn.classList.add('bg-blue-50', 'border-blue-600', 'text-slate-900', 'ring-2', 'ring-blue-600/80', 'shadow-xs');
 
         // 2. Update color label
         if (colorLabel) {

@@ -31,7 +31,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
   <section class="bg-gradient-to-b from-white via-slate-50 to-slate-100/70 text-slate-900 py-12 md:py-16 border-b border-slate-200 relative overflow-hidden">
     <div class="absolute inset-0 opacity-[0.03] bg-[radial-gradient(#0f172a_1px,transparent_1px)] [background-size:20px_20px] pointer-events-none"></div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-      <span class="inline-block bg-red-600 text-white text-[11px] font-black px-3.5 py-1 rounded-full uppercase tracking-widest mb-3 shadow-xs">
+      <span class="inline-block bg-blue-700 text-white text-[11px] font-black px-3.5 py-1 rounded-full uppercase tracking-widest mb-3 shadow-xs">
         Pakistan's Premier Automotive Rental Directory
       </span>
       <h1 class="text-3xl md:text-5xl font-black text-slate-950 tracking-tight mb-3">
@@ -84,7 +84,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="border-b border-slate-200 pb-4 mb-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
-          <span class="text-xs font-black text-red-600 uppercase tracking-widest block mb-1">Step 1 — Choose a Brand</span>
+          <span class="text-xs font-black text-blue-700 uppercase tracking-widest block mb-1">Step 1 — Choose a Brand</span>
           <h2 class="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">Explore by Brand ({PAKISTAN_BRANDS.length} Brands in Pakistan)</h2>
         </div>
         <a href="#fleet-catalog-section" class="text-xs font-bold text-slate-600 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 px-3.5 py-1.5 rounded-lg border border-slate-200 transition-colors">
@@ -98,9 +98,9 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
           return (
             <a
               href={`/vehicles/${brand.slug}/`}
-              class="bg-slate-50/80 hover:bg-white rounded-xl p-3 border border-slate-200 hover:border-red-500 hover:shadow-md transition-all text-center flex flex-col items-center justify-center group hover:-translate-y-0.5"
+              class="bg-slate-50/80 hover:bg-white rounded-xl p-3 border border-slate-200 hover:border-blue-600 hover:shadow-md transition-all text-center flex flex-col items-center justify-center group hover:-translate-y-0.5"
             >
-              <span class="text-xs font-black text-slate-900 group-hover:text-red-600 transition-colors block">
+              <span class="text-xs font-black text-slate-900 group-hover:text-blue-700 transition-colors block">
                 {brand.name}
               </span>
               <span class="text-[10px] text-slate-500 font-medium mt-0.5 block">
@@ -121,7 +121,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
       <div class="bg-white rounded-3xl p-6 md:p-7 border border-slate-200/90 shadow-[0_10px_35px_-5px_rgba(0,0,0,0.05)] mb-10 space-y-5">
         <div class="flex flex-col md:flex-row items-start md:items-center justify-between border-b border-slate-100 pb-4 gap-3">
           <div>
-            <span class="text-xs font-black text-red-600 uppercase tracking-widest block mb-0.5">Step 2 — Filter & Configure</span>
+            <span class="text-xs font-black text-blue-700 uppercase tracking-widest block mb-0.5">Step 2 — Filter & Configure</span>
             <h2 class="text-xl md:text-2xl font-black text-slate-950 flex items-center gap-2 tracking-tight">
               <span>All 39 Vehicle Models & Color Options</span>
             </h2>
@@ -133,7 +133,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
             <button
               type="button"
               id="reset-filters-btn"
-              class="text-xs text-slate-500 hover:text-red-600 underline hidden font-bold"
+              class="text-xs text-slate-500 hover:text-blue-700 underline hidden font-bold"
             >
               Reset Filters
             </button>
@@ -149,7 +149,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
             type="text"
             id="fleet-search-input"
             placeholder="Search 39 models, brands, colors, or features (e.g., Prado, Fortuner, BYD Seal, Haval, White, Black, Hybrid, 7-seater)..."
-            class="w-full bg-slate-50 border border-slate-200 rounded-xl py-3 pl-11 pr-4 text-sm text-slate-900 placeholder-slate-400 focus:bg-white focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-500 transition-all font-semibold"
+            class="w-full bg-slate-50 border border-slate-200 rounded-xl py-3 pl-11 pr-4 text-sm text-slate-900 placeholder-slate-400 focus:bg-white focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all font-semibold"
           />
         </div>
 
@@ -160,7 +160,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
               type="button"
               class={`filter-cat-btn text-xs font-bold px-3.5 py-2 rounded-xl transition-all duration-200 border ${
                 cat.key === 'all'
-                  ? 'bg-red-600 text-white border-red-500 shadow-md font-black scale-105'
+                  ? 'bg-blue-700 text-white border-blue-600 shadow-md font-black scale-105'
                   : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200 hover:text-slate-900'
               }`}
               data-cat={cat.key}
@@ -174,28 +174,28 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
         <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 pt-2 text-xs">
           <div>
             <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Brand</label>
-            <select id="filter-brand" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2 text-slate-800 font-bold focus:ring-1 focus:ring-red-500 focus:outline-none">
+            <select id="filter-brand" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2 text-slate-800 font-bold focus:ring-1 focus:ring-blue-600 focus:outline-none">
               {brandsList.map(b => <option value={b}>{b === 'All' ? 'All Brands (21)' : b}</option>)}
             </select>
           </div>
 
           <div>
             <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Fuel / Powertrain</label>
-            <select id="filter-fuel" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2 text-slate-800 font-bold focus:ring-1 focus:ring-red-500 focus:outline-none">
+            <select id="filter-fuel" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2 text-slate-800 font-bold focus:ring-1 focus:ring-blue-600 focus:outline-none">
               {fuelTypes.map(f => <option value={f}>{f === 'All' ? 'All Fuel Types' : f}</option>)}
             </select>
           </div>
 
           <div>
             <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Transmission</label>
-            <select id="filter-transmission" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2 text-slate-800 font-bold focus:ring-1 focus:ring-red-500 focus:outline-none">
+            <select id="filter-transmission" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2 text-slate-800 font-bold focus:ring-1 focus:ring-blue-600 focus:outline-none">
               {transmissions.map(t => <option value={t}>{t === 'All' ? 'All Transmissions' : t}</option>)}
             </select>
           </div>
 
           <div>
             <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Rental Mode</label>
-            <select id="filter-mode" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2 text-slate-800 font-bold focus:ring-1 focus:ring-red-500 focus:outline-none">
+            <select id="filter-mode" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2 text-slate-800 font-bold focus:ring-1 focus:ring-blue-600 focus:outline-none">
               <option value="All">All Rental Modes</option>
               <option value="Self Drive">Self Drive Available</option>
               <option value="With Driver">With Chauffeur Only</option>
@@ -204,7 +204,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
 
           <div>
             <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Passenger Capacity</label>
-            <select id="filter-capacity" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2 text-slate-800 font-bold focus:ring-1 focus:ring-red-500 focus:outline-none">
+            <select id="filter-capacity" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2 text-slate-800 font-bold focus:ring-1 focus:ring-blue-600 focus:outline-none">
               <option value="All">Any Seating Capacity</option>
               <option value="4">4-5 Seats (Sedan / Hatch)</option>
               <option value="7">7 Seats (SUV / MPV)</option>
@@ -224,7 +224,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
           return (
             <div
               class={`vehicle-card bg-white rounded-2xl border transition-all duration-300 hover:-translate-y-1 hover:shadow-xl overflow-hidden flex flex-col justify-between relative ${
-                vehicle.isCoreFleet ? 'border-slate-200/90 hover:border-red-500 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.06)]' : 'border-slate-200/90 hover:border-slate-400 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)]'
+                vehicle.isCoreFleet ? 'border-slate-200/90 hover:border-blue-600 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.06)]' : 'border-slate-200/90 hover:border-slate-400 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)]'
               }`}
               data-id={vehicle.id}
               data-slug={vehicle.slug}
@@ -264,7 +264,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
                       {vehicle.category}
                     </span>
                     {vehicle.engineCc && (
-                      <span class="bg-red-600 text-white text-[10px] font-black px-2 py-0.5 rounded tracking-wider shadow-xs">
+                      <span class="bg-blue-700 text-white text-[10px] font-black px-2 py-0.5 rounded tracking-wider shadow-xs">
                         {vehicle.engineCc}
                       </span>
                     )}
@@ -295,10 +295,10 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
                   <!-- Title Hierarchy -->
                   <div>
                     <div class="flex items-center justify-between">
-                      <span class="text-[10px] font-black text-red-600 uppercase tracking-widest">{vehicle.brand}</span>
+                      <span class="text-[10px] font-black text-blue-700 uppercase tracking-widest">{vehicle.brand}</span>
                       <span class="text-[10px] font-semibold text-slate-500">{vehicle.modelYear}</span>
                     </div>
-                    <a href={vehicle.detailUrl} class="hover:text-red-600 transition-colors block">
+                    <a href={vehicle.detailUrl} class="hover:text-blue-700 transition-colors block">
                       <h3 class="text-xl font-black text-slate-900 tracking-tight leading-snug">
                         {vehicle.model}
                       </h3>
@@ -323,7 +323,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
                           type="button"
                           class={`color-swatch-btn w-6 h-6 rounded-full border transition-all duration-200 relative group/swatch ${
                             cIdx === 0
-                              ? 'ring-2 ring-red-500 ring-offset-2 ring-offset-white scale-110'
+                              ? 'ring-2 ring-blue-600 ring-offset-2 ring-offset-white scale-110'
                               : 'hover:scale-110 opacity-80 hover:opacity-100'
                           }`}
                           style={`background-color: ${c.hex}; border-color: ${c.border || '#cbd5e1'};`}
@@ -394,7 +394,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
                 <!-- Book Your Trip CTA with Dynamic Color Query Param -->
                 <a
                   href={`${vehicle.bookingUrl}&color=${encodeURIComponent(defaultColor)}`}
-                  class="vehicle-booking-cta w-full bg-red-600 hover:bg-red-700 text-white font-extrabold text-sm py-3 rounded-xl block text-center shadow-md transition-all flex items-center justify-center gap-2 active:scale-98"
+                  class="vehicle-booking-cta w-full bg-blue-700 hover:bg-blue-800 text-white font-extrabold text-sm py-3 rounded-xl block text-center shadow-md transition-all flex items-center justify-center gap-2 active:scale-98"
                 >
                   <span>BOOK YOUR TRIP</span>
                   <span>→</span>
@@ -431,7 +431,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
         <button
           type="button"
           id="clear-all-filters-btn"
-          class="bg-red-600 hover:bg-red-700 text-white text-xs font-black px-5 py-2.5 rounded-xl shadow-md transition-all inline-block active:scale-98 uppercase"
+          class="bg-blue-700 hover:bg-blue-800 text-white text-xs font-black px-5 py-2.5 rounded-xl shadow-md transition-all inline-block active:scale-98 uppercase"
         >
           Reset All Filters
         </button>
@@ -441,7 +441,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
       <div class="mt-16 bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-[0_10px_35px_-5px_rgba(0,0,0,0.05)] space-y-6">
         <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between border-b border-slate-100 pb-5 gap-3">
           <div>
-            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-red-50 border border-red-200 text-red-600 text-xs font-black mb-2">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-black mb-2">
               <span>📍 Physical Fleet & Showroom Verification</span>
             </div>
             <h3 class="text-2xl font-black text-slate-950 tracking-tight">
@@ -464,7 +464,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 group hover:border-red-500 hover:shadow-lg transition-all">
+          <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 group hover:border-blue-600 hover:shadow-lg transition-all">
             <div class="aspect-[4/3] overflow-hidden bg-slate-100">
               <img
                 src="/images/office/4wheels-hq-billboard-wide.webp"
@@ -479,7 +479,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
             </div>
           </div>
 
-          <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 group hover:border-red-500 hover:shadow-lg transition-all">
+          <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 group hover:border-blue-600 hover:shadow-lg transition-all">
             <div class="aspect-[4/3] overflow-hidden bg-slate-100">
               <img
                 src="/images/office/4wheels-fleet-lineup-civics-fortuner.webp"
@@ -494,7 +494,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
             </div>
           </div>
 
-          <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 group hover:border-red-500 hover:shadow-lg transition-all">
+          <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 group hover:border-blue-600 hover:shadow-lg transition-all">
             <div class="aspect-[4/3] overflow-hidden bg-slate-100">
               <img
                 src="/images/office/4wheels-office-entrance-prado-civic.webp"
@@ -509,7 +509,7 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
             </div>
           </div>
 
-          <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 group hover:border-red-500 hover:shadow-lg transition-all">
+          <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 group hover:border-blue-600 hover:shadow-lg transition-all">
             <div class="aspect-[4/3] overflow-hidden bg-slate-100">
               <img
                 src="/images/office/4wheels-fleet-yard-yaris-sportage-pajero.webp"
@@ -662,11 +662,11 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
     if (capacitySelect) capacitySelect.value = 'All';
 
     catButtons.forEach(b => {
-      b.classList.remove('bg-red-600', 'text-white', 'border-red-500', 'shadow-md', 'scale-105');
+      b.classList.remove('bg-blue-700', 'text-white', 'border-blue-600', 'shadow-md', 'scale-105');
       b.classList.add('bg-slate-800', 'text-slate-300', 'border-slate-700');
       if (b.getAttribute('data-cat') === 'all') {
         b.classList.remove('bg-slate-800', 'text-slate-300', 'border-slate-700');
-        b.classList.add('bg-red-600', 'text-white', 'border-red-500', 'shadow-md', 'scale-105');
+        b.classList.add('bg-blue-700', 'text-white', 'border-blue-600', 'shadow-md', 'scale-105');
       }
     });
 
@@ -683,12 +683,12 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
       activeCat = cat;
 
       catButtons.forEach(b => {
-        b.classList.remove('bg-red-600', 'text-white', 'border-red-500', 'shadow-md', 'scale-105');
+        b.classList.remove('bg-blue-700', 'text-white', 'border-blue-600', 'shadow-md', 'scale-105');
         b.classList.add('bg-slate-800', 'text-slate-300', 'border-slate-700');
       });
 
       btn.classList.remove('bg-slate-800', 'text-slate-300', 'border-slate-700');
-      btn.classList.add('bg-red-600', 'text-white', 'border-red-500', 'shadow-md', 'scale-105');
+      btn.classList.add('bg-blue-700', 'text-white', 'border-blue-600', 'shadow-md', 'scale-105');
 
       applyFilters();
     });
@@ -719,11 +719,11 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
 
         // 1. Update Active Ring Styling
         swatches.forEach(s => {
-          s.classList.remove('ring-2', 'ring-red-500', 'ring-offset-2', 'ring-offset-slate-900', 'scale-110');
+          s.classList.remove('ring-2', 'ring-blue-600', 'ring-offset-2', 'ring-offset-slate-900', 'scale-110');
           s.classList.add('opacity-80');
         });
         swatch.classList.remove('opacity-80');
-        swatch.classList.add('ring-2', 'ring-red-500', 'ring-offset-2', 'ring-offset-slate-900', 'scale-110');
+        swatch.classList.add('ring-2', 'ring-blue-600', 'ring-offset-2', 'ring-offset-slate-900', 'scale-110');
 
         // 2. Update Color Name Display
         if (label) {
@@ -765,11 +765,11 @@ const brandsList = ['All', ...PAKISTAN_BRANDS.map(b => b.name)];
     if (matchingBtn) {
       activeCat = targetCat;
       catButtons.forEach(b => {
-        b.classList.remove('bg-red-600', 'text-white', 'border-red-500', 'shadow-md', 'scale-105');
+        b.classList.remove('bg-blue-700', 'text-white', 'border-blue-600', 'shadow-md', 'scale-105');
         b.classList.add('bg-slate-800', 'text-slate-300', 'border-slate-700');
       });
       matchingBtn.classList.remove('bg-slate-800', 'text-slate-300', 'border-slate-700');
-      matchingBtn.classList.add('bg-red-600', 'text-white', 'border-red-500', 'shadow-md', 'scale-105');
+      matchingBtn.classList.add('bg-blue-700', 'text-white', 'border-blue-600', 'shadow-md', 'scale-105');
     }
   }
 

@@ -52,14 +52,14 @@ const companyLinks = [
 
       <!-- Column 1: Rent -->
       <div>
-        <h3 class="text-slate-900 font-black text-sm mb-4 tracking-wider uppercase border-b border-slate-200 pb-2 text-red-600 flex items-center gap-1.5">
+        <h3 class="text-slate-900 font-black text-sm mb-4 tracking-wider uppercase border-b border-slate-200 pb-2 text-blue-700 flex items-center gap-1.5">
           <span>🚗 Rent</span>
         </h3>
         <ul class="space-y-2 text-xs">
           {rentLinks.map(link => (
             <li>
-              <a href={link.href} class="text-slate-600 hover:text-red-600 font-medium transition-colors flex items-center gap-1.5">
-                <span class="text-red-500 font-bold">›</span> {link.name}
+              <a href={link.href} class="text-slate-600 hover:text-blue-700 font-medium transition-colors flex items-center gap-1.5">
+                <span class="text-blue-600 font-bold">›</span> {link.name}
               </a>
             </li>
           ))}
@@ -132,7 +132,7 @@ const companyLinks = [
         <div class="pt-2 border-t border-slate-200 space-y-2">
           <a
             href="/booking/"
-            class="block w-full bg-red-600 hover:bg-red-700 text-white font-extrabold py-2.5 px-4 rounded-xl text-center transition-all text-xs shadow-sm uppercase tracking-wider"
+            class="block w-full bg-blue-700 hover:bg-blue-800 text-white font-extrabold py-2.5 px-4 rounded-xl text-center transition-all text-xs shadow-sm uppercase tracking-wider"
           >
             BOOK YOUR TRIP
           </a>
@@ -153,7 +153,7 @@ const companyLinks = [
         <p class="font-extrabold text-slate-900 text-sm mb-1 flex items-center gap-1.5">
           <span>📞 Customer Care Line</span>
         </p>
-        <a href={BUSINESS_INFO.telLink} class="text-red-600 font-bold hover:underline text-sm block">
+        <a href={BUSINESS_INFO.telLink} class="text-blue-700 font-bold hover:underline text-sm block">
           {BUSINESS_INFO.phoneDisplay}
         </a>
         <p class="text-slate-500 font-medium">Direct phone bookings & assistance</p>
@@ -175,11 +175,11 @@ const companyLinks = [
         © {new Date().getFullYear()} {BUSINESS_INFO.name}. {BUSINESS_INFO.trustBadge}. All rights reserved.
       </div>
       <div class="flex items-center gap-4 font-medium">
-        <a href={BUSINESS_INFO.facebookUrl} target="_blank" rel="noopener noreferrer" class="hover:text-red-600 transition-colors">
+        <a href={BUSINESS_INFO.facebookUrl} target="_blank" rel="noopener noreferrer" class="hover:text-blue-700 transition-colors">
           Official Facebook
         </a>
         <span>•</span>
-        <a href="/official/" class="hover:text-red-600 transition-colors">
+        <a href="/official/" class="hover:text-blue-700 transition-colors">
           Verify Official Branch
         </a>
       </div>

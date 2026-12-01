@@ -50,7 +50,7 @@ const directoryBreadcrumb = {
     <!-- Breadcrumbs -->
     <nav class="bg-slate-100/80 border-b border-slate-200 py-3 px-4 sm:px-6 lg:px-8 text-xs text-slate-500">
       <div class="max-w-7xl mx-auto flex items-center gap-2">
-        <a href="/" class="hover:text-red-600 transition-colors">Home</a>
+        <a href="/" class="hover:text-blue-700 transition-colors">Home</a>
         <span>/</span>
         <span class="font-bold text-slate-900">Vehicles Directory</span>
       </div>
@@ -59,11 +59,11 @@ const directoryBreadcrumb = {
     <!-- Directory Hero Header -->
     <section class="bg-gradient-to-b from-slate-50 via-white to-slate-100/60 py-12 px-4 sm:px-6 lg:px-8 border-b border-slate-200">
       <div class="max-w-7xl mx-auto text-center space-y-4">
-        <span class="text-xs font-black uppercase tracking-widest text-red-600 bg-red-50 border border-red-200 px-3.5 py-1.5 rounded-full inline-block shadow-2xs">
+        <span class="text-xs font-black uppercase tracking-widest text-blue-700 bg-blue-50 border border-blue-200 px-3.5 py-1.5 rounded-full inline-block shadow-2xs">
           Official Pakistan Vehicle Directory
         </span>
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight">
-          Explore Pakistan Vehicle Brands & <span class="text-red-600">Rental Catalog</span>
+          Explore Pakistan Vehicle Brands & <span class="text-blue-700">Rental Catalog</span>
         </h1>
         <p class="text-slate-600 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
           Browse active automotive manufacturers in Pakistan. Select a brand below to view available 4WHEELS core fleet vehicles alongside request-on-demand Pakistan catalog models.
@@ -72,7 +72,7 @@ const directoryBreadcrumb = {
         <div class="pt-4 flex flex-wrap justify-center gap-3">
           <a
             href="/booking/"
-            class="bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs px-5 py-3 rounded-xl transition-all shadow-md flex items-center gap-2"
+            class="bg-blue-700 hover:bg-blue-800 text-white font-extrabold text-xs px-5 py-3 rounded-xl transition-all shadow-md flex items-center gap-2"
           >
             🚘 Visual Vehicle Configurator
           </a>
@@ -104,18 +104,18 @@ const directoryBreadcrumb = {
           return (
             <a
               href={`/vehicles/${brand.slug}/`}
-              class="bg-white hover:bg-slate-50 border border-slate-200 hover:border-red-500 rounded-2xl p-5 text-center transition-all shadow-2xs hover:shadow-md group flex flex-col justify-between"
+              class="bg-white hover:bg-slate-50 border border-slate-200 hover:border-blue-600 rounded-2xl p-5 text-center transition-all shadow-2xs hover:shadow-md group flex flex-col justify-between"
             >
               <div>
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">{brand.country}</span>
-                <h3 class="text-lg sm:text-xl font-black text-slate-900 group-hover:text-red-600 transition-colors">
+                <h3 class="text-lg sm:text-xl font-black text-slate-900 group-hover:text-blue-700 transition-colors">
                   {brand.name}
                 </h3>
               </div>
 
               <div class="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between text-xs">
                 <span class="text-slate-500 font-medium">{brandModelCount} {brandModelCount === 1 ? 'Model' : 'Models'}</span>
-                <span class="text-red-600 font-extrabold group-hover:translate-x-0.5 transition-transform">→</span>
+                <span class="text-blue-700 font-extrabold group-hover:translate-x-0.5 transition-transform">→</span>
               </div>
             </a>
           );
@@ -134,7 +134,7 @@ const directoryBreadcrumb = {
             Confirmed 4WHEELS Core Fleet Vehicles
           </h2>
         </div>
-        <a href="/fleet/" class="text-xs font-bold text-red-600 hover:underline">
+        <a href="/fleet/" class="text-xs font-bold text-blue-700 hover:underline">
           View Dedicated Fleet Gallery →
         </a>
       </div>
@@ -142,7 +142,7 @@ const directoryBreadcrumb = {
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {confirmedFleet.map(car => (
           <div
-            class="bg-white rounded-2xl border border-slate-200 hover:border-red-500 overflow-hidden transition-all shadow-xs hover:shadow-md flex flex-col justify-between cursor-pointer group"
+            class="bg-white rounded-2xl border border-slate-200 hover:border-blue-600 overflow-hidden transition-all shadow-xs hover:shadow-md flex flex-col justify-between cursor-pointer group"
             onclick={`if (!event.target.closest('a')) window.location.href='/vehicles/${car.brandSlug}/${car.slug}/'`}
           >
             <div>
@@ -156,7 +156,7 @@ const directoryBreadcrumb = {
                   <span class="text-xs font-bold text-slate-500">{car.bodyType}</span>
                 </div>
 
-                <h3 class="text-lg font-black text-slate-900 group-hover:text-red-600 transition-colors">{car.brand} {car.model}</h3>
+                <h3 class="text-lg font-black text-slate-900 group-hover:text-blue-700 transition-colors">{car.brand} {car.model}</h3>
                 <p class="text-xs text-slate-500">{car.variant}</p>
 
                 <div class="bg-slate-50 rounded-xl p-3 border border-slate-200 text-xs space-y-1">
@@ -181,7 +181,7 @@ const directoryBreadcrumb = {
               </a>
               <a
                 href={`/booking/?vehicle=${car.slug}&brand=${encodeURIComponent(car.brand)}&model=${encodeURIComponent(car.model)}&category=${car.category}`}
-                class="bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs py-2.5 rounded-xl text-center transition-colors shadow-sm"
+                class="bg-blue-700 hover:bg-blue-800 text-white font-extrabold text-xs py-2.5 rounded-xl text-center transition-colors shadow-sm"
               >
                 Book Your Trip
               </a>
@@ -222,7 +222,7 @@ const directoryBreadcrumb = {
                   <span class="text-xs font-bold text-slate-500">{car.bodyType}</span>
                 </div>
 
-                <h3 class="text-lg font-black text-slate-900 group-hover:text-red-600 transition-colors">{car.brand} {car.model}</h3>
+                <h3 class="text-lg font-black text-slate-900 group-hover:text-blue-700 transition-colors">{car.brand} {car.model}</h3>
                 <p class="text-xs text-slate-500">{car.variant}</p>
 
                 <div class="bg-slate-50 rounded-xl p-3 border border-slate-200 text-xs space-y-1">
@@ -247,7 +247,7 @@ const directoryBreadcrumb = {
               </a>
               <a
                 href={`/booking/?vehicle=${car.slug}&brand=${encodeURIComponent(car.brand)}&model=${encodeURIComponent(car.model)}&category=${car.category}`}
-                class="bg-slate-900 hover:bg-red-600 text-white font-extrabold text-xs py-2.5 rounded-xl text-center transition-colors shadow-xs"
+                class="bg-slate-900 hover:bg-blue-700 text-white font-extrabold text-xs py-2.5 rounded-xl text-center transition-colors shadow-xs"
               >
                 Request Model
               </a>
