@@ -22,6 +22,8 @@ const siteUrl = BUSINESS_INFO.siteUrl;
 const cleanPath = canonicalPath ? (canonicalPath.endsWith('/') ? canonicalPath : `${canonicalPath}/`) : '';
 const canonicalURL = canonicalUrl || new URL(cleanPath, siteUrl).href;
 const ogImageURL = new URL(ogImage, siteUrl).href;
+const googleAdsId = import.meta.env.PUBLIC_GOOGLE_ADS_ID || '';
+const googleAdsLabel = import.meta.env.PUBLIC_GOOGLE_ADS_CONVERSION_LABEL || '';
 ---
 
 <meta charset="UTF-8" />
@@ -29,12 +31,17 @@ const ogImageURL = new URL(ogImage, siteUrl).href;
 
 <!-- Google tag (gtag.js) -->
 <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-CQDNLE6CRS"></script>
-<script is:inline>
+<script is:inline define:vars={{ googleAdsId, googleAdsLabel }}>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
   gtag('config', 'G-CQDNLE6CRS');
+  if (googleAdsId) {
+    gtag('config', googleAdsId);
+  }
+  window.__4WHEELS_ADS_ID = googleAdsId;
+  window.__4WHEELS_ADS_LABEL = googleAdsLabel;
 </script>
 <title>{title}</title>
 <meta name="description" content={description} />

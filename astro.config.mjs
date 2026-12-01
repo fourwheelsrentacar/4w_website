@@ -48,7 +48,6 @@ export default defineConfig({
           item.changefreq = 'weekly';
           item.priority = 0.7;
         }
-        item.lastmod = new Date();
         return item;
       }
     }),
